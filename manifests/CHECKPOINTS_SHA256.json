@@ -1,0 +1,925 @@
+{
+ "checkpoints": {
+  "/data/egorecon/runs/BEST_v2data_step100000.pt": {
+   "file": "checkpoints\\runs\\BEST_v2data_step100000.pt",
+   "bytes": 2587964598,
+   "modified_utc": "2026-11-18 17:24:42",
+   "sha256_server": "de025bdcc85e4eab58f51f731d9ebc679749fdb5d622fa728b484b1eccf96ff9",
+   "sha256_local": "de025bdcc85e4eab58f51f731d9ebc679749fdb5d622fa728b484b1eccf96ff9",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:03:56",
+   "kept_locally": true,
+   "meaning": "v2 数据训练的最优检查点（100,000 步）；与论文里的 Original（旧流程 100k 检查点）是同一个文件"
+  },
+  "/data/egorecon/runs/BEST_v3data_step123500.pt": {
+   "file": "checkpoints\\runs\\BEST_v3data_step123500.pt",
+   "bytes": 2588280054,
+   "modified_utc": "2026-11-22 11:07:55",
+   "sha256_server": "4cffa4b3e114313f96a59f475d0bfbf11c3522c4c81cd6498d302f4712389be3",
+   "sha256_local": "4cffa4b3e114313f96a59f475d0bfbf11c3522c4c81cd6498d302f4712389be3",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:05:08",
+   "kept_locally": true,
+   "meaning": "v3 数据训练的最优检查点（123,500 步，含优化器状态）"
+  },
+  "/data/egorecon/workspace/experiments/corrected_retraining_20261121/source_camera_run/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\corrected_retraining_20261121\\source_camera_run\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-21 21:42:33",
+   "sha256_server": "822ec6a3d5c80b6414e8468860f517282d5f089327b9ffce77f6a26c5c27e1d9",
+   "sha256_local": "822ec6a3d5c80b6414e8468860f517282d5f089327b9ffce77f6a26c5c27e1d9",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:06:17",
+   "kept_locally": true,
+   "meaning": "修正数据续训的最优检查点：论文里的 Source-cam 1000（种子 20261121，含优化器状态）"
+  },
+  "/data/egorecon/workspace/experiments/corrected_retraining_20261121/source_camera_run/checkpoint_update005000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\corrected_retraining_20261121\\source_camera_run\\checkpoint_update005000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-22 04:13:51",
+   "sha256_server": "87aab640f921848733ab9ed013a2abe2dbb963478155de01df1f51067aa57abd",
+   "sha256_local": "87aab640f921848733ab9ed013a2abe2dbb963478155de01df1f51067aa57abd",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:07:29",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/corrected_retraining_20261121/world_control_run/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\corrected_retraining_20261121\\world_control_run\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-22 05:50:24",
+   "sha256_server": "e786880600daca3dec692897d0076be5190a38fa87f270a776d752cd205be3cf",
+   "sha256_local": "e786880600daca3dec692897d0076be5190a38fa87f270a776d752cd205be3cf",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:08:47",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/xl_expanded_clean/checkpoint_step0100000.pt": {
+   "file": "checkpoints\\runs\\xl_expanded_clean\\checkpoint_step0100000.pt",
+   "bytes": 2587964598,
+   "modified_utc": "2026-11-18 17:24:42",
+   "sha256_server": "de025bdcc85e4eab58f51f731d9ebc679749fdb5d622fa728b484b1eccf96ff9",
+   "sha256_local": "de025bdcc85e4eab58f51f731d9ebc679749fdb5d622fa728b484b1eccf96ff9",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:09:57",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/BEST_v1data_step56500.pt": {
+   "file": "checkpoints\\runs\\BEST_v1data_step56500.pt",
+   "bytes": 2587383414,
+   "modified_utc": "2026-11-16 11:27:03",
+   "sha256_server": "368e738da2dfbd1ac037be11f57819d486ad0452f51afa42d68fcb6af19c3a42",
+   "sha256_local": "368e738da2dfbd1ac037be11f57819d486ad0452f51afa42d68fcb6af19c3a42",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:11:10",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/rotation_fix_20261120/smoke/repair_step0004.pt": {
+   "file": "checkpoints\\workspace\\experiments\\rotation_fix_20261120\\smoke\\repair_step0004.pt",
+   "bytes": 862509324,
+   "modified_utc": "2026-11-20 00:38:50",
+   "sha256_server": "b48b070ed28342af3e33027b6f6e4235c608fd5d3e8eb9f3a94c1307f45540f7",
+   "sha256_local": "b48b070ed28342af3e33027b6f6e4235c608fd5d3e8eb9f3a94c1307f45540f7",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:11:36",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/rotation_fix_20261120/control_run/repair_step1000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\rotation_fix_20261120\\control_run\\repair_step1000.pt",
+   "bytes": 862509388,
+   "modified_utc": "2026-11-20 01:18:47",
+   "sha256_server": "516aefd1d038d32a17b2b4dfce81cbbc19ed0fd869b07ef91c6ad04e5cb04d3f",
+   "sha256_local": "516aefd1d038d32a17b2b4dfce81cbbc19ed0fd869b07ef91c6ad04e5cb04d3f",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:11:37",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/rotation_fix_20261120/repair_run/repair_step1000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\rotation_fix_20261120\\repair_run\\repair_step1000.pt",
+   "bytes": 862509324,
+   "modified_utc": "2026-11-20 01:00:08",
+   "sha256_server": "4f7535e285b647f98d8218e9ed52f06c58900df358d005145d9675a3ca21efab",
+   "sha256_local": "4f7535e285b647f98d8218e9ed52f06c58900df358d005145d9675a3ca21efab",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:11:52",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_defaultweights/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_defaultweights\\checkpoint_update001000.pt",
+   "bytes": 2586639748,
+   "modified_utc": "2026-11-24 17:42:36",
+   "sha256_server": "8d618f31c37d7bc0bd5a00fabc6d8953c30bad74193e1d6fc3a1900bff847412",
+   "sha256_local": "8d618f31c37d7bc0bd5a00fabc6d8953c30bad74193e1d6fc3a1900bff847412",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:13:10",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/xl_expanded_grow/checkpoint_step0056500.pt": {
+   "file": "checkpoints\\runs\\xl_expanded_grow\\checkpoint_step0056500.pt",
+   "bytes": 2587383414,
+   "modified_utc": "2026-11-16 11:27:03",
+   "sha256_server": "368e738da2dfbd1ac037be11f57819d486ad0452f51afa42d68fcb6af19c3a42",
+   "sha256_local": "368e738da2dfbd1ac037be11f57819d486ad0452f51afa42d68fcb6af19c3a42",
+   "verified": true,
+   "copied_from": "G:\\egorecon_backup_20261125\\checkpoints\\runs\\BEST_v1data_step56500.pt",
+   "finished": "2026-11-25 11:13:41",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/xl_v3_b32/checkpoint_step0123500.pt": {
+   "file": "checkpoints\\runs\\xl_v3_b32\\checkpoint_step0123500.pt",
+   "bytes": 2588280054,
+   "modified_utc": "2026-11-22 11:07:55",
+   "sha256_server": "4cffa4b3e114313f96a59f475d0bfbf11c3522c4c81cd6498d302f4712389be3",
+   "sha256_local": "4cffa4b3e114313f96a59f475d0bfbf11c3522c4c81cd6498d302f4712389be3",
+   "verified": true,
+   "copied_from": "G:\\egorecon_backup_20261125\\checkpoints\\runs\\BEST_v3data_step123500.pt",
+   "finished": "2026-11-25 11:14:18",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_noanchor/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_noanchor\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 15:08:56",
+   "sha256_server": "9bfa4c85e207a438dc60c5a0e38ec08afa181dd330f6bc26e211ff27e429bd24",
+   "sha256_local": "9bfa4c85e207a438dc60c5a0e38ec08afa181dd330f6bc26e211ff27e429bd24",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:14:27",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_nocamera/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_nocamera\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-25 00:08:25",
+   "sha256_server": "bacdd0633bef2352849ec513f38acba8608d24a5a2ce4f83fa8fc773ba2af94f",
+   "sha256_local": "bacdd0633bef2352849ec513f38acba8608d24a5a2ce4f83fa8fc773ba2af94f",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:15:35",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_nodepth/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_nodepth\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 23:26:38",
+   "sha256_server": "dac35eef091fe1d32474d244cc9fd3c41562a5a41f82a143882f22c3684ad10b",
+   "sha256_local": "dac35eef091fe1d32474d244cc9fd3c41562a5a41f82a143882f22c3684ad10b",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:16:53",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_nograph/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_nograph\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 19:05:45",
+   "sha256_server": "b5bee253588e2882e1b0a7c7d62fe72a7f19577c6e5568ab6d72609e0f7e8b21",
+   "sha256_local": "b5bee253588e2882e1b0a7c7d62fe72a7f19577c6e5568ab6d72609e0f7e8b21",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:18:05",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_nolayers/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_nolayers\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 01:49:52",
+   "sha256_server": "dc1a71f01b48ce6e55990965587c51f57ef51ef4fabaa0261a98ac344eab14b9",
+   "sha256_local": "dc1a71f01b48ce6e55990965587c51f57ef51ef4fabaa0261a98ac344eab14b9",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:19:17",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_noobserved/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_noobserved\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 12:15:24",
+   "sha256_server": "a1ffde1f11ccd8679d9889a1ee78aa850e27e035e15c42aaa9a9bd1c6b941855",
+   "sha256_local": "a1ffde1f11ccd8679d9889a1ee78aa850e27e035e15c42aaa9a9bd1c6b941855",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:20:30",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_noscene/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_noscene\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 23:26:09",
+   "sha256_server": "61075ee845b21ec226ed8ad99455c788891218bbe430c459609f9907a2814d22",
+   "sha256_local": "61075ee845b21ec226ed8ad99455c788891218bbe430c459609f9907a2814d22",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:21:48",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_nosolver/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_nosolver\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 18:46:44",
+   "sha256_server": "15eb1f67530eacb4fb4534c192a10ce831ff29a63af571bc5c55a2c42774b0bf",
+   "sha256_local": "15eb1f67530eacb4fb4534c192a10ce831ff29a63af571bc5c55a2c42774b0bf",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:22:59",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_notissue/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_notissue\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 20:43:20",
+   "sha256_server": "0b3c49685627d89bdf879b0c0eeabb7b60bb3d371c82f0ace12ae4677d2e1ebd",
+   "sha256_local": "0b3c49685627d89bdf879b0c0eeabb7b60bb3d371c82f0ace12ae4677d2e1ebd",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:24:12",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_novariance/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_novariance\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 12:40:16",
+   "sha256_server": "a3c54c303c16cfa6ee61e572fd2f81c4011c09678547b5f4beb39cd2d9839b6a",
+   "sha256_local": "a3c54c303c16cfa6ee61e572fd2f81c4011c09678547b5f4beb39cd2d9839b6a",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:25:19",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_novisibility/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_novisibility\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 01:50:13",
+   "sha256_server": "41856a39b9847832a99b8a2541ddf5c575fa60a8fe311c0e8708734487dccf4f",
+   "sha256_local": "41856a39b9847832a99b8a2541ddf5c575fa60a8fe311c0e8708734487dccf4f",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:26:42",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_seed2/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_seed2\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 16:43:28",
+   "sha256_server": "c2fa66948a00e0f62fb01c0dd2c8d0469663e13c62ad2050f20da0d1499bd4c5",
+   "sha256_local": "c2fa66948a00e0f62fb01c0dd2c8d0469663e13c62ad2050f20da0d1499bd4c5",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:27:51",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_seed3/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_seed3\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 20:43:12",
+   "sha256_server": "daa6123ce1ba927e71c51cb9f1ef8e92b64e92941761934fdae48dba4105dec7",
+   "sha256_local": "daa6123ce1ba927e71c51cb9f1ef8e92b64e92941761934fdae48dba4105dec7",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:28:59",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_seed4/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_seed4\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 09:21:58",
+   "sha256_server": "4782407684ce9bf715ad62fde6cdc454ac5552b9db3f6f016fc64cf165280139",
+   "sha256_local": "4782407684ce9bf715ad62fde6cdc454ac5552b9db3f6f016fc64cf165280139",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:30:12",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_seed5/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_seed5\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 15:13:43",
+   "sha256_server": "2591dca534a1b5e43cbf7578d1a283ad98a185ef4b77f8f8ee8ebefd9058567d",
+   "sha256_local": "2591dca534a1b5e43cbf7578d1a283ad98a185ef4b77f8f8ee8ebefd9058567d",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:31:26",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_solver1/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_solver1\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 09:11:05",
+   "sha256_server": "8bfb01eaeefc6fd0cdf804880fc892b4fb78b29f89d10feb8cfcf3b55585ce25",
+   "sha256_local": "8bfb01eaeefc6fd0cdf804880fc892b4fb78b29f89d10feb8cfcf3b55585ce25",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:32:42",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_nolayers_s2/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_nolayers_s2\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 17:42:10",
+   "sha256_server": "c5856fb73a556c4f944b99423317cec17b00397419c7a983be6de582a163e5a2",
+   "sha256_local": "c5856fb73a556c4f944b99423317cec17b00397419c7a983be6de582a163e5a2",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:33:50",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_nolayers_s3/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_nolayers_s3\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 20:04:23",
+   "sha256_server": "f6bd4b85cb280a2db8ff9550a78204e942fbe0a05e1cbb3a38fc792fa2b3f65d",
+   "sha256_local": "f6bd4b85cb280a2db8ff9550a78204e942fbe0a05e1cbb3a38fc792fa2b3f65d",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:35:07",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_nosolver_s2/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_nosolver_s2\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 22:12:27",
+   "sha256_server": "a7ed256a8c67b2443d60641e38063f21c6d8a403787e4c15ce3a0d10dd0f4f6d",
+   "sha256_local": "a7ed256a8c67b2443d60641e38063f21c6d8a403787e4c15ce3a0d10dd0f4f6d",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:36:20",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_notissue_s2/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_notissue_s2\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 22:34:34",
+   "sha256_server": "034ba5b2a35094b0a8b57565d74d7c9929b72c8e888d90f97d7b5244c29fc54d",
+   "sha256_local": "034ba5b2a35094b0a8b57565d74d7c9929b72c8e888d90f97d7b5244c29fc54d",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:37:31",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_seed1_rerun2/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_seed1_rerun2\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 20:03:55",
+   "sha256_server": "75380ce0c14fa12a2a677fa03248c01b9f2815b494ec468f4e8ffbe37660895c",
+   "sha256_local": "75380ce0c14fa12a2a677fa03248c01b9f2815b494ec468f4e8ffbe37660895c",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:38:43",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s1/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s1\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 21:58:04",
+   "sha256_server": "8cde8fe2a755d97c57da2babbadce5e34d4b16e779b63a30436ebb9c5c089e5c",
+   "sha256_local": "8cde8fe2a755d97c57da2babbadce5e34d4b16e779b63a30436ebb9c5c089e5c",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:39:56",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s2/checkpoint_update001000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s2\\checkpoint_update001000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-23 21:58:15",
+   "sha256_server": "2824bba931c62b0b08e49a9387a84c420802844f0e57164e8fa3573cdc793f65",
+   "sha256_local": "2824bba931c62b0b08e49a9387a84c420802844f0e57164e8fa3573cdc793f65",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:41:08",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s1/checkpoint_update002000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s1\\checkpoint_update002000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 00:26:20",
+   "sha256_server": "4195408935e5208ff9c5e086ad508faeaac753c3676e7393ba160c1ff5d7c1a1",
+   "sha256_local": "4195408935e5208ff9c5e086ad508faeaac753c3676e7393ba160c1ff5d7c1a1",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:42:25",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s2/checkpoint_update002000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s2\\checkpoint_update002000.pt",
+   "bytes": 2586639876,
+   "modified_utc": "2026-11-24 00:26:35",
+   "sha256_server": "a3101b0a7505378d063fb733ba898a941c14d4fa18c49716d0f2eefc7129b992",
+   "sha256_local": "a3101b0a7505378d063fb733ba898a941c14d4fa18c49716d0f2eefc7129b992",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:43:36",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s1/checkpoint_update003000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s1\\checkpoint_update003000.pt",
+   "bytes": 2586640644,
+   "modified_utc": "2026-11-24 10:07:57",
+   "sha256_server": "20b4bad24a3ac7dd5e17c5553326d20273a352928ec5767c1e76b529fdded472",
+   "sha256_local": "20b4bad24a3ac7dd5e17c5553326d20273a352928ec5767c1e76b529fdded472",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:44:53",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s2/checkpoint_update003000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s2\\checkpoint_update003000.pt",
+   "bytes": 2586640644,
+   "modified_utc": "2026-11-24 10:10:16",
+   "sha256_server": "9f5869d6ce4651a31f8bffc1fa659a175bb5f619cfd8168d1b87a166887654cb",
+   "sha256_local": "9f5869d6ce4651a31f8bffc1fa659a175bb5f619cfd8168d1b87a166887654cb",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:46:01",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s1/checkpoint_update005000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s1\\checkpoint_update005000.pt",
+   "bytes": 2586640644,
+   "modified_utc": "2026-11-24 15:14:29",
+   "sha256_server": "9d5726a8f8fe18bc32e09197bd8acf5a83f304b49ee8472b9bb21bd3c1150cf0",
+   "sha256_local": "9d5726a8f8fe18bc32e09197bd8acf5a83f304b49ee8472b9bb21bd3c1150cf0",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:47:21",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s2/checkpoint_update005000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s2\\checkpoint_update005000.pt",
+   "bytes": 2586640644,
+   "modified_utc": "2026-11-24 15:14:30",
+   "sha256_server": "c9f5eae082b516b68c525b895ff4482034058d53bbd31e316fad3e2f5c951f95",
+   "sha256_local": "c9f5eae082b516b68c525b895ff4482034058d53bbd31e316fad3e2f5c951f95",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:48:30",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s1/checkpoint_update007500.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s1\\checkpoint_update007500.pt",
+   "bytes": 2586640644,
+   "modified_utc": "2026-11-24 21:14:07",
+   "sha256_server": "88b6678b31f8d2c326a45deae8030cd9262fa849c0ce468923dd08f6d11e1eba",
+   "sha256_local": "88b6678b31f8d2c326a45deae8030cd9262fa849c0ce468923dd08f6d11e1eba",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:49:39",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s2/checkpoint_update007500.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s2\\checkpoint_update007500.pt",
+   "bytes": 2586640644,
+   "modified_utc": "2026-11-24 21:13:28",
+   "sha256_server": "3b41c87447ae906658723cc95c5bbdb9346990a383c3f2f1c2b5092939787c72",
+   "sha256_local": "3b41c87447ae906658723cc95c5bbdb9346990a383c3f2f1c2b5092939787c72",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:50:52",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s1/checkpoint_update010000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s1\\checkpoint_update010000.pt",
+   "bytes": 2586640644,
+   "modified_utc": "2026-11-25 02:12:02",
+   "sha256_server": "3300face8991d40c2b3cb899ea7c6f519aef05da51e0d91b5ea2de2c67b9c262",
+   "sha256_local": "3300face8991d40c2b3cb899ea7c6f519aef05da51e0d91b5ea2de2c67b9c262",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:52:11",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/major3_ablations_20261123/source_1000_curve_s2/checkpoint_update010000.pt": {
+   "file": "checkpoints\\workspace\\experiments\\major3_ablations_20261123\\source_1000_curve_s2\\checkpoint_update010000.pt",
+   "bytes": 2586640644,
+   "modified_utc": "2026-11-25 02:13:11",
+   "sha256_server": "7968cf141da2a378ca92f72cf718d93a28d9763ad8f72395c6abb86992c1ff1c",
+   "sha256_local": "7968cf141da2a378ca92f72cf718d93a28d9763ad8f72395c6abb86992c1ff1c",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:53:19",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/rotation_fix_20261120/control_run/repair_step0500.pt": {
+   "file": "checkpoints\\workspace\\experiments\\rotation_fix_20261120\\control_run\\repair_step0500.pt",
+   "bytes": 862509388,
+   "modified_utc": "2026-11-20 01:08:17",
+   "sha256_server": "0b83aad3453fdd1dfc9254797698ed0a61162d2d6ca14e237b5059ea5b09be03",
+   "sha256_local": "0b83aad3453fdd1dfc9254797698ed0a61162d2d6ca14e237b5059ea5b09be03",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:53:47",
+   "kept_locally": false
+  },
+  "/data/egorecon/workspace/experiments/rotation_fix_20261120/repair_run/repair_step0500.pt": {
+   "file": "checkpoints\\workspace\\experiments\\rotation_fix_20261120\\repair_run\\repair_step0500.pt",
+   "bytes": 862509324,
+   "modified_utc": "2026-11-20 00:49:41",
+   "sha256_server": "4e5c46dd7edba4edd607e4345ad09501233d3f09b71e71f53d6d85e257c53ae9",
+   "sha256_local": "4e5c46dd7edba4edd607e4345ad09501233d3f09b71e71f53d6d85e257c53ae9",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:54:08",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_clip2/checkpoint_step0105000.pt": {
+   "file": "checkpoints\\runs\\ablation_clip2\\checkpoint_step0105000.pt",
+   "bytes": 2588031862,
+   "modified_utc": "2026-11-21 22:25:00",
+   "sha256_server": "e3a3e658c71943768d944f2b0ac92cf593e087612e49a438bd4db4704607bfd5",
+   "sha256_local": "e3a3e658c71943768d944f2b0ac92cf593e087612e49a438bd4db4704607bfd5",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:55:21",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_no_scene_v2/checkpoint_step0105000.pt": {
+   "file": "checkpoints\\runs\\ablation_no_scene_v2\\checkpoint_step0105000.pt",
+   "bytes": 2588031862,
+   "modified_utc": "2026-11-20 16:16:15",
+   "sha256_server": "bcfe7fdcae766429b26447f6176d9cae4ad662dfd248f4c19aa2305b96e27527",
+   "sha256_local": "bcfe7fdcae766429b26447f6176d9cae4ad662dfd248f4c19aa2305b96e27527",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:56:37",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_no_tissue/checkpoint_step0105000.pt": {
+   "file": "checkpoints\\runs\\ablation_no_tissue\\checkpoint_step0105000.pt",
+   "bytes": 2588031862,
+   "modified_utc": "2026-11-21 17:41:43",
+   "sha256_server": "9a8e58ee1c9d7c0bd5113db6bea6e6bee0198222d665373b1cb73b27aead3f34",
+   "sha256_local": "9a8e58ee1c9d7c0bd5113db6bea6e6bee0198222d665373b1cb73b27aead3f34",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:57:44",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_solver1/checkpoint_step0105000.pt": {
+   "file": "checkpoints\\runs\\ablation_solver1\\checkpoint_step0105000.pt",
+   "bytes": 2588031862,
+   "modified_utc": "2026-11-21 20:48:23",
+   "sha256_server": "ed653370122cf9e7a34bda9941890ce160c82676e5201eb59aa5af495aa68222",
+   "sha256_local": "ed653370122cf9e7a34bda9941890ce160c82676e5201eb59aa5af495aa68222",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:59:05",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/xl_expanded_clean/model.pt": {
+   "file": "checkpoints\\runs\\xl_expanded_clean\\model.pt",
+   "bytes": 863802670,
+   "modified_utc": "2026-11-20 09:00:37",
+   "sha256_server": "08460d1b64da25a67eb0e9c6132609807a241f35df061c21fa07720cabd9b813",
+   "sha256_local": "08460d1b64da25a67eb0e9c6132609807a241f35df061c21fa07720cabd9b813",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:59:28",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_clip2/model.pt": {
+   "file": "checkpoints\\runs\\ablation_clip2\\model.pt",
+   "bytes": 863869742,
+   "modified_utc": "2026-11-21 22:41:14",
+   "sha256_server": "f8e5e3d7f0ef0218cc707e4f12a7bfddb3dad827a63225e929b8e75f8ffb4a7d",
+   "sha256_local": "f8e5e3d7f0ef0218cc707e4f12a7bfddb3dad827a63225e929b8e75f8ffb4a7d",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 11:59:51",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_no_scene_v2/model.pt": {
+   "file": "checkpoints\\runs\\ablation_no_scene_v2\\model.pt",
+   "bytes": 863869742,
+   "modified_utc": "2026-11-20 16:49:45",
+   "sha256_server": "01921f72eea6db39a70aee70199bdd3f5ba6d25f67571d73f2165d95951f3977",
+   "sha256_local": "01921f72eea6db39a70aee70199bdd3f5ba6d25f67571d73f2165d95951f3977",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 12:00:12",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_no_tissue/model.pt": {
+   "file": "checkpoints\\runs\\ablation_no_tissue\\model.pt",
+   "bytes": 863869742,
+   "modified_utc": "2026-11-21 18:17:19",
+   "sha256_server": "275eb41dda3e26de53c6495d593f99122d8c2510f7a59fcf7f4762fdaa797921",
+   "sha256_local": "275eb41dda3e26de53c6495d593f99122d8c2510f7a59fcf7f4762fdaa797921",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 12:00:35",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_short_teacher/model.pt": {
+   "file": "checkpoints\\runs\\ablation_short_teacher\\model.pt",
+   "bytes": 862666926,
+   "modified_utc": "2026-11-22 05:12:39",
+   "sha256_server": "3d1e9c8cf0a2c953f149675fa9f482eb7ad12378fb5e9e6201d1f9f914ecee87",
+   "sha256_local": "3d1e9c8cf0a2c953f149675fa9f482eb7ad12378fb5e9e6201d1f9f914ecee87",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 12:01:03",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/ablation_solver1/model.pt": {
+   "file": "checkpoints\\runs\\ablation_solver1\\model.pt",
+   "bytes": 863869742,
+   "modified_utc": "2026-11-21 21:24:08",
+   "sha256_server": "b3c50eb7ca08c769b0401c69dd5ff10a2bbc8d5d1d207431155c88f5d2bbd306",
+   "sha256_local": "b3c50eb7ca08c769b0401c69dd5ff10a2bbc8d5d1d207431155c88f5d2bbd306",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 12:01:28",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/xl_m0_a100_s2000/model.pt": {
+   "file": "checkpoints\\runs\\xl_m0_a100_s2000\\model.pt",
+   "bytes": 2586558730,
+   "modified_utc": "2026-11-14 15:38:15",
+   "sha256_server": "cffd14dc4cfdffd8eafb38b3a0e819adc867b217f77bd140396c44167b341913",
+   "sha256_local": "cffd14dc4cfdffd8eafb38b3a0e819adc867b217f77bd140396c44167b341913",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 12:02:40",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/xl_expanded_grow/checkpoint_step0056000.pt": {
+   "file": "checkpoints\\runs\\xl_expanded_grow\\checkpoint_step0056000.pt",
+   "bytes": 2587376758,
+   "modified_utc": "2026-11-16 11:13:19",
+   "sha256_server": "4229aba9c6e2dfd65d362ea45e634a82f45d211daf44229f4315bad9d4e091e9",
+   "sha256_local": "4229aba9c6e2dfd65d362ea45e634a82f45d211daf44229f4315bad9d4e091e9",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 12:03:52",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/xl_m0_a100_s2000/checkpoint.pt": {
+   "file": "checkpoints\\runs\\xl_m0_a100_s2000\\checkpoint.pt",
+   "bytes": 2586620582,
+   "modified_utc": "2026-11-14 15:38:02",
+   "sha256_server": "c0f081f607549e9c057244d59e36071e81af63f27c1a3aa31104bbf41aa37bc9",
+   "sha256_local": "c0f081f607549e9c057244d59e36071e81af63f27c1a3aa31104bbf41aa37bc9",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 12:05:05",
+   "kept_locally": false
+  },
+  "/data/egorecon/runs/xl_v3_b32/checkpoint_step0123000.pt": {
+   "file": "checkpoints\\runs\\xl_v3_b32\\checkpoint_step0123000.pt",
+   "bytes": 2588273334,
+   "modified_utc": "2026-11-22 10:54:20",
+   "sha256_server": "dff6ae2752f09e57097cd6791374c6f7657d0d6c32d3ea640201c44fcdad5eec",
+   "sha256_local": "dff6ae2752f09e57097cd6791374c6f7657d0d6c32d3ea640201c44fcdad5eec",
+   "verified": true,
+   "copied_from": null,
+   "finished": "2026-11-25 12:06:06",
+   "kept_locally": false
+  }
+ },
+ "configuration_files": {
+  "/data/egorecon/runs/xl_smoke_1114_213938/resolved_config.json": {
+   "file": "checkpoints\\runs\\xl_smoke_1114_213938\\resolved_config.json",
+   "bytes": 1245,
+   "sha256_server": "02ab7b3bfe707b4337cf2a9cc669cea1878e555e2ee02d339b74f06202748bcf",
+   "verified": true
+  },
+  "/data/egorecon/runs/xl_m0_a100_s2000/resolved_config.json": {
+   "file": "checkpoints\\runs\\xl_m0_a100_s2000\\resolved_config.json",
+   "bytes": 1249,
+   "sha256_server": "aaf6c0495210130293a9b8d0de4cd88b750cf9d61ec17f81077853c135e4a09b",
+   "verified": true
+  },
+  "/data/egorecon/runs/xl_m0_a100_s2000/metrics.json": {
+   "file": "checkpoints\\runs\\xl_m0_a100_s2000\\metrics.json",
+   "bytes": 589,
+   "sha256_server": "4c69370c8b93ac3ece1eb6142615bc35c05b2de175478dc2004ef1503eaeada9",
+   "verified": true
+  },
+  "/data/egorecon/runs/xl_expanded_grow/resolved_config.json": {
+   "file": "checkpoints\\runs\\xl_expanded_grow\\resolved_config.json",
+   "bytes": 14950,
+   "sha256_server": "35e8f80ae02e83dcdac1b02be571f57ddb00637ac7fd6a8bb85dff17b8beba41",
+   "verified": true
+  },
+  "/data/egorecon/runs/xl_expanded_clean/resolved_config.json": {
+   "file": "checkpoints\\runs\\xl_expanded_clean\\resolved_config.json",
+   "bytes": 14953,
+   "sha256_server": "3beac964a85d075fe4f9e0ea31e3565bad8991b286cce634552ef6f72603eed0",
+   "verified": true
+  },
+  "/data/egorecon/runs/xl_expanded_clean/metrics.json": {
+   "file": "checkpoints\\runs\\xl_expanded_clean\\metrics.json",
+   "bytes": 587,
+   "sha256_server": "f207142874d6131e081c015521f68125be2b11a55a851870779897751963d612",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_short_teacher/resolved_config.json": {
+   "file": "checkpoints\\runs\\ablation_short_teacher\\resolved_config.json",
+   "bytes": 14952,
+   "sha256_server": "3aba397e3932f70059b402485e131151f7314fcc1a32caf80355626c0216307d",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_short_teacher/metrics.json": {
+   "file": "checkpoints\\runs\\ablation_short_teacher\\metrics.json",
+   "bytes": 588,
+   "sha256_server": "173d06a47b6df5ead59c5fb2bc9ad738a070fdbd59b07ffcbc85e73411729063",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_no_scene_v2/resolved_config.json": {
+   "file": "checkpoints\\runs\\ablation_no_scene_v2\\resolved_config.json",
+   "bytes": 14953,
+   "sha256_server": "61c20f91b89df7fa93d9cc46630099675d19143264c3b98c5ccff3216714b065",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_no_scene_v2/metrics.json": {
+   "file": "checkpoints\\runs\\ablation_no_scene_v2\\metrics.json",
+   "bytes": 588,
+   "sha256_server": "810e9a05c774065c24c670bb724ab23353679d7b4e52aff29ba303d573425bff",
+   "verified": true
+  },
+  "/data/egorecon/runs/xl_v3_b32/resolved_config.json": {
+   "file": "checkpoints\\runs\\xl_v3_b32\\resolved_config.json",
+   "bytes": 14953,
+   "sha256_server": "60625a63a80fb6f40400c47ae5abeece59b9ac3e4a2d1dff222f2ecab7819ebb",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_no_tissue/resolved_config.json": {
+   "file": "checkpoints\\runs\\ablation_no_tissue\\resolved_config.json",
+   "bytes": 14953,
+   "sha256_server": "61c20f91b89df7fa93d9cc46630099675d19143264c3b98c5ccff3216714b065",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_no_tissue/metrics.json": {
+   "file": "checkpoints\\runs\\ablation_no_tissue\\metrics.json",
+   "bytes": 585,
+   "sha256_server": "11d184c260a0eaea409fa7742fdff353e3384765f7e839a03c40334576440b93",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_solver1/resolved_config.json": {
+   "file": "checkpoints\\runs\\ablation_solver1\\resolved_config.json",
+   "bytes": 14953,
+   "sha256_server": "ebd52bb612f7cc22cefa2af19dbd5318548f93bec2a8b5c195b70ada1db2c3f0",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_solver1/metrics.json": {
+   "file": "checkpoints\\runs\\ablation_solver1\\metrics.json",
+   "bytes": 588,
+   "sha256_server": "56f867515731163160a95e634a44b2f09fe5b2e1d992700bc250c1ec6e1bec52",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_clip2/resolved_config.json": {
+   "file": "checkpoints\\runs\\ablation_clip2\\resolved_config.json",
+   "bytes": 14953,
+   "sha256_server": "0fd270c43b72ae0814bcc4dec29999767a4767400e5f6e1ded37f6e08efa93f3",
+   "verified": true
+  },
+  "/data/egorecon/runs/ablation_clip2/metrics.json": {
+   "file": "checkpoints\\runs\\ablation_clip2\\metrics.json",
+   "bytes": 589,
+   "sha256_server": "f58a5563b9bf42ca46dc7b3a4f20fc3b09f732cc4e41c56eb6bd4529908f8bb3",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/egorecon_xl.yaml": {
+   "file": "checkpoints\\code\\configs\\egorecon_xl.yaml",
+   "bytes": 700,
+   "sha256_server": "583d4c589b35be26854ce02d90b930c0af884ed917e6972e546da46550a8a0c7",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/expanded_v1.yaml": {
+   "file": "checkpoints\\code\\configs\\expanded_v1.yaml",
+   "bytes": 3319,
+   "sha256_server": "3c4661d514090e4d0ba64d93eec4a58428de2d9841b3db8745f561d9f0f42b88",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/expanded_v2.yaml": {
+   "file": "checkpoints\\code\\configs\\expanded_v2.yaml",
+   "bytes": 3433,
+   "sha256_server": "bb075380f5bf277bcf7b139aa524fa00cde19fd2cdf0f18b654caaf3ac815d04",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/motion_taxonomy.yaml": {
+   "file": "checkpoints\\code\\configs\\motion_taxonomy.yaml",
+   "bytes": 4322,
+   "sha256_server": "8a971002a4a910a4a7cf7453ae22b5c3d29d24207ebc749029b38564137bc128",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/openbayes_data_manifest.yaml": {
+   "file": "checkpoints\\code\\configs\\openbayes_data_manifest.yaml",
+   "bytes": 2077,
+   "sha256_server": "faa1b47018f1159c54f8c49edeeb853098738e54a8717a57eca28ca19922d44c",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/egorecon_xl_a100.yaml": {
+   "file": "checkpoints\\code\\configs\\egorecon_xl_a100.yaml",
+   "bytes": 700,
+   "sha256_server": "4e28ed75ebf9680a2dff6b0d743a0522f3c43b7df6812aa7c5a7c0b8da88209c",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/egorecon_xl_expanded.yaml": {
+   "file": "checkpoints\\code\\configs\\egorecon_xl_expanded.yaml",
+   "bytes": 7048,
+   "sha256_server": "e1b50d527b2391b47870694025d0dc8a856577caaf69ea0bdf4ffec388c54262",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/expanded_v2_split.json": {
+   "file": "checkpoints\\code\\configs\\expanded_v2_split.json",
+   "bytes": 16071,
+   "sha256_server": "e4f1119e7da03235b65989f757861c62b0d908e3b69f49adebbb46364701d7c9",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/egorecon_xl_expanded_live.yaml": {
+   "file": "checkpoints\\code\\configs\\egorecon_xl_expanded_live.yaml",
+   "bytes": 7048,
+   "sha256_server": "e1b50d527b2391b47870694025d0dc8a856577caaf69ea0bdf4ffec388c54262",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_overfit_test.yaml": {
+   "file": "checkpoints\\code\\configs\\_overfit_test.yaml",
+   "bytes": 704,
+   "sha256_server": "1b56d800fa99502d5568497a255ed2e2c441ae4643bd3ae4ea57d4dfa81f476c",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_clean_live.yaml": {
+   "file": "checkpoints\\code\\configs\\_clean_live.yaml",
+   "bytes": 7048,
+   "sha256_server": "e1b50d527b2391b47870694025d0dc8a856577caaf69ea0bdf4ffec388c54262",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_clean_live_b4.yaml": {
+   "file": "checkpoints\\code\\configs\\_clean_live_b4.yaml",
+   "bytes": 7051,
+   "sha256_server": "80bd7265c4d18cc978adcb1c2a29c35f08257840dd70639768f58372260b8158",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_grow_live_b4.yaml": {
+   "file": "checkpoints\\code\\configs\\_grow_live_b4.yaml",
+   "bytes": 7048,
+   "sha256_server": "28752f267ada1a580fbc45bf2ac89967cfb4222edd11f343c8767e335b523b4c",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_grow_live_b16.yaml": {
+   "file": "checkpoints\\code\\configs\\_grow_live_b16.yaml",
+   "bytes": 7049,
+   "sha256_server": "80a5415930738a271c7c31a1a90b8bb661bddcedfc44a339f1d834ed0351e47b",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_grow_live_b12.yaml": {
+   "file": "checkpoints\\code\\configs\\_grow_live_b12.yaml",
+   "bytes": 7049,
+   "sha256_server": "0e64fbdbe7506f19406ee005fb02be82de6034ed76af6e371c2eceee11f453d1",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_clean_live_b16.yaml": {
+   "file": "checkpoints\\code\\configs\\_clean_live_b16.yaml",
+   "bytes": 7052,
+   "sha256_server": "fa3e331ed080c72cddf07176f6c50626472357ca95b4ffb5c69e8a9001b25928",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_grow_live_b8.yaml": {
+   "file": "checkpoints\\code\\configs\\_grow_live_b8.yaml",
+   "bytes": 7048,
+   "sha256_server": "e1b50d527b2391b47870694025d0dc8a856577caaf69ea0bdf4ffec388c54262",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_clean_live_b8.yaml": {
+   "file": "checkpoints\\code\\configs\\_clean_live_b8.yaml",
+   "bytes": 7051,
+   "sha256_server": "829558a0d214e6e1bdc583a6d5773c16f049ec589d772f235a55ff52edc467bb",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_clean_live_b32.yaml": {
+   "file": "checkpoints\\code\\configs\\_clean_live_b32.yaml",
+   "bytes": 7052,
+   "sha256_server": "a48abcf3a39be1ce57e5a2d09dc4762232256eef11823fd640f8798399c26da2",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_clean_live_b16acc2.yaml": {
+   "file": "checkpoints\\code\\configs\\_clean_live_b16acc2.yaml",
+   "bytes": 7052,
+   "sha256_server": "dab2bb628f5907df2a030cd2360433fefa23bb30e811a31fdc5262d8ae8ac768",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/_clean_live_b8acc4.yaml": {
+   "file": "checkpoints\\code\\configs\\_clean_live_b8acc4.yaml",
+   "bytes": 7051,
+   "sha256_server": "1ea646f3fb110f0821f4b8e44d4034c3d8be0b5c62cc40d503eee2224d82ce3e",
+   "verified": true
+  },
+  "/data/egorecon/code/configs/finetune_fix.yaml": {
+   "file": "checkpoints\\code\\configs\\finetune_fix.yaml",
+   "bytes": 784,
+   "sha256_server": "aa6e45c40d38b2a33830724e46c70f8ebbea363ea6c98f819adcee57e0718d5d",
+   "verified": true
+  }
+ }
+}

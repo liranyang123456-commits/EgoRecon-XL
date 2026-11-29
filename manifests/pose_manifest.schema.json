@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "protocol_id",
+    "sequences"
+  ],
+  "properties": {
+    "protocol_id": {
+      "enum": ["egorecon_independent_validation_20261121_v1", "egorecon_independent_validation_20261121_v2", "egorecon_independent_validation_20261121_v3"],
+      "description": "v1/v2 remain archived; new257-frame generation adopts geometry-only oriented placement v3 and must match its frozen protocol hash."
+    },
+    "protocol_sha256": {
+      "type": "string"
+    },
+    "sequences": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "source_files",
+          "frame_source_fields",
+          "frame_ids",
+          "timestamps_seconds",
+          "scene_id",
+          "mesh_id",
+          "camera_program_id",
+          "condition"
+        ],
+        "properties": {
+          "scene_id": {
+            "type": "string"
+          },
+          "anatomy_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_anatomy_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mesh_id": {
+            "type": "string"
+          },
+          "mesh_sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "camera_program_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tissue_program_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "condition": {
+            "enum": [
+              "camera_only",
+              "tissue_only",
+              "both",
+              "static_static"
+            ]
+          },
+          "version": {
+            "enum": [
+              "camera_only",
+              "tissue_only",
+              "both",
+              "static_static"
+            ]
+          },
+          "fps": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "tissue_program": {
+            "type": "object",
+            "properties": {
+              "cause": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "frequency_hz": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "period_seconds": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "phase_radians": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "period_verified_from_generator": {
+                "type": "boolean"
+              },
+              "phase_coverage_verified_from_material_gt": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": true
+          },
+          "source_files": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "frame_source_fields": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "image",
+                "pose"
+              ],
+              "properties": {
+                "image": {
+                  "enum": [
+                    "image_k",
+                    "image_next"
+                  ]
+                },
+                "pose": {
+                  "enum": [
+                    "T_k",
+                    "T_next"
+                  ]
+                }
+              }
+            }
+          },
+          "frame_ids": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "timestamps_seconds": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,62 @@
+{
+  "camera_05_rcm_stop_and_go__camera_only__gtpose": {
+    "SSIM": 0.9530564546585083,
+    "PSNR": 41.952354431152344,
+    "LPIPS": 0.05331623554229736
+  },
+  "camera_05_rcm_stop_and_go__camera_only__src1000": {
+    "SSIM": 0.5378870368003845,
+    "PSNR": 19.042098999023438,
+    "LPIPS": 0.39341825246810913
+  },
+  "camera_05_rcm_stop_and_go__camera_only__src5000": {
+    "SSIM": 0.4164446294307709,
+    "PSNR": 17.034320831298828,
+    "LPIPS": 0.41957157850265503
+  },
+  "camera_05_rcm_stop_and_go__camera_only__world1000": {
+    "SSIM": 0.538078248500824,
+    "PSNR": 19.045116424560547,
+    "LPIPS": 0.3968866169452667
+  },
+  "core_local_push_mixed_8.0mm__both__gtpose": {
+    "SSIM": 0.7607702612876892,
+    "PSNR": 32.128761291503906,
+    "LPIPS": 0.29408207535743713
+  },
+  "core_local_push_mixed_8.0mm__both__src1000": {
+    "SSIM": 0.10852313041687012,
+    "PSNR": 19.130441665649414,
+    "LPIPS": 0.6585855484008789
+  },
+  "core_local_push_mixed_8.0mm__both__src5000": {
+    "SSIM": 0.6695507764816284,
+    "PSNR": 28.498188018798828,
+    "LPIPS": 0.4411976635456085
+  },
+  "core_local_push_mixed_8.0mm__both__world1000": {
+    "SSIM": 0.1019216775894165,
+    "PSNR": 19.06784439086914,
+    "LPIPS": 0.6591376662254333
+  },
+  "core_peristalsis_lateral_2.0mm__both__gtpose": {
+    "SSIM": 0.8231309652328491,
+    "PSNR": 34.08565139770508,
+    "LPIPS": 0.21125151216983795
+  },
+  "core_peristalsis_lateral_2.0mm__both__src1000": {
+    "SSIM": 0.809311032295227,
+    "PSNR": 30.937713623046875,
+    "LPIPS": 0.25476089119911194
+  },
+  "core_peristalsis_lateral_2.0mm__both__src5000": {
+    "SSIM": 0.8268947601318359,
+    "PSNR": 33.648597717285156,
+    "LPIPS": 0.229166641831398
+  },
+  "core_peristalsis_lateral_2.0mm__both__world1000": {
+    "SSIM": 0.8110781311988831,
+    "PSNR": 30.949188232421875,
+    "LPIPS": 0.2594882547855377
+  }
+}

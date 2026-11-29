@@ -1,0 +1,518 @@
+{
+  "public_baselines/endo4dgx_simcol_src1000_l1/test/ours_7000/renders": {
+    "protocol": "uint8 PNG RGB /255, full image, no mask/crop, mean per-view PSNR and 3DGS 11x11 Gaussian SSIM; no LPIPS recomputation",
+    "test_set_hash": "438ee61a9d9a",
+    "n": 7,
+    "PSNR": 11.697826651617346,
+    "SSIM": 0.619657005582537,
+    "per_view": [
+      {
+        "file": "00000.png",
+        "gt_sha256": "8aa26d0448c020c93109ac2b000203e07c4497b7e85ebe556bba6724df453dac",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 11.804711829326308,
+        "SSIM": 0.5962135791778564
+      },
+      {
+        "file": "00001.png",
+        "gt_sha256": "92b0b03c4e4ffc849cb390db7911a483d51724c612db92ab608e5be1056ed0cb",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 10.101118966603405,
+        "SSIM": 0.6111756563186646
+      },
+      {
+        "file": "00002.png",
+        "gt_sha256": "7f02fcfb3aafbb2e6e83fd4c82f45e07225641545919105e33093a01baa1259b",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 13.317864973593135,
+        "SSIM": 0.6022033095359802
+      },
+      {
+        "file": "00003.png",
+        "gt_sha256": "b420a5532f9802c12009639bc71f8ddd988d25b9ff9a0ae4bdbde1bc48cc7763",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 10.811066713847083,
+        "SSIM": 0.6241097450256348
+      },
+      {
+        "file": "00004.png",
+        "gt_sha256": "db57e65e270a9742bbdf304b8f73930824d4db28502169efcad8eef2feae5636",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 11.438229959329442,
+        "SSIM": 0.6265086531639099
+      },
+      {
+        "file": "00005.png",
+        "gt_sha256": "3b5b94338fa32a6b4b4fe0f883a9a424417b02bd8425477bdd95a4f04a697b05",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 10.797993947546571,
+        "SSIM": 0.5850702524185181
+      },
+      {
+        "file": "00006.png",
+        "gt_sha256": "727622373f7a337baa10d19868cd4487f37447589892efd7746f7e61135a6aee",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 13.613800171075477,
+        "SSIM": 0.6923178434371948
+      }
+    ]
+  },
+  "public_baselines/endo4dgx_simcol_src1000_l1/test/ours_7000/render_restored": {
+    "protocol": "uint8 PNG RGB /255, full image, no mask/crop, mean per-view PSNR and 3DGS 11x11 Gaussian SSIM; no LPIPS recomputation",
+    "test_set_hash": "438ee61a9d9a",
+    "n": 7,
+    "PSNR": 16.295231420973128,
+    "SSIM": 0.819091260433197,
+    "per_view": [
+      {
+        "file": "00000.png",
+        "gt_sha256": "8aa26d0448c020c93109ac2b000203e07c4497b7e85ebe556bba6724df453dac",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 16.175184774181012,
+        "SSIM": 0.8116450309753418
+      },
+      {
+        "file": "00001.png",
+        "gt_sha256": "92b0b03c4e4ffc849cb390db7911a483d51724c612db92ab608e5be1056ed0cb",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 14.589042894868694,
+        "SSIM": 0.8149213194847107
+      },
+      {
+        "file": "00002.png",
+        "gt_sha256": "7f02fcfb3aafbb2e6e83fd4c82f45e07225641545919105e33093a01baa1259b",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 15.71002175555051,
+        "SSIM": 0.8132465481758118
+      },
+      {
+        "file": "00003.png",
+        "gt_sha256": "b420a5532f9802c12009639bc71f8ddd988d25b9ff9a0ae4bdbde1bc48cc7763",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 15.279864180882385,
+        "SSIM": 0.8125085830688477
+      },
+      {
+        "file": "00004.png",
+        "gt_sha256": "db57e65e270a9742bbdf304b8f73930824d4db28502169efcad8eef2feae5636",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 12.546817799553732,
+        "SSIM": 0.8000834584236145
+      },
+      {
+        "file": "00005.png",
+        "gt_sha256": "3b5b94338fa32a6b4b4fe0f883a9a424417b02bd8425477bdd95a4f04a697b05",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 16.41830947119192,
+        "SSIM": 0.789556622505188
+      },
+      {
+        "file": "00006.png",
+        "gt_sha256": "727622373f7a337baa10d19868cd4487f37447589892efd7746f7e61135a6aee",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 23.347379070583628,
+        "SSIM": 0.8916772603988647
+      }
+    ]
+  },
+  "public_baselines/endo4dgx_simcol_src1000_l2/test/ours_7000/renders": {
+    "protocol": "uint8 PNG RGB /255, full image, no mask/crop, mean per-view PSNR and 3DGS 11x11 Gaussian SSIM; no LPIPS recomputation",
+    "test_set_hash": "438ee61a9d9a",
+    "n": 7,
+    "PSNR": 12.065209788029335,
+    "SSIM": 0.6387555599212646,
+    "per_view": [
+      {
+        "file": "00000.png",
+        "gt_sha256": "8aa26d0448c020c93109ac2b000203e07c4497b7e85ebe556bba6724df453dac",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 12.566922158893396,
+        "SSIM": 0.6309114694595337
+      },
+      {
+        "file": "00001.png",
+        "gt_sha256": "92b0b03c4e4ffc849cb390db7911a483d51724c612db92ab608e5be1056ed0cb",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 10.57993642517342,
+        "SSIM": 0.6216439008712769
+      },
+      {
+        "file": "00002.png",
+        "gt_sha256": "7f02fcfb3aafbb2e6e83fd4c82f45e07225641545919105e33093a01baa1259b",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 13.684929131401518,
+        "SSIM": 0.6061133146286011
+      },
+      {
+        "file": "00003.png",
+        "gt_sha256": "b420a5532f9802c12009639bc71f8ddd988d25b9ff9a0ae4bdbde1bc48cc7763",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 11.459633080047025,
+        "SSIM": 0.6563227772712708
+      },
+      {
+        "file": "00004.png",
+        "gt_sha256": "db57e65e270a9742bbdf304b8f73930824d4db28502169efcad8eef2feae5636",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 11.383137743776084,
+        "SSIM": 0.6256632208824158
+      },
+      {
+        "file": "00005.png",
+        "gt_sha256": "3b5b94338fa32a6b4b4fe0f883a9a424417b02bd8425477bdd95a4f04a697b05",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 10.987206338137234,
+        "SSIM": 0.6197316646575928
+      },
+      {
+        "file": "00006.png",
+        "gt_sha256": "727622373f7a337baa10d19868cd4487f37447589892efd7746f7e61135a6aee",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 13.79470363877666,
+        "SSIM": 0.7109025716781616
+      }
+    ]
+  },
+  "public_baselines/endo4dgx_simcol_src1000_l2/test/ours_7000/render_restored": {
+    "protocol": "uint8 PNG RGB /255, full image, no mask/crop, mean per-view PSNR and 3DGS 11x11 Gaussian SSIM; no LPIPS recomputation",
+    "test_set_hash": "438ee61a9d9a",
+    "n": 7,
+    "PSNR": 16.14614842825764,
+    "SSIM": 0.8065574594906398,
+    "per_view": [
+      {
+        "file": "00000.png",
+        "gt_sha256": "8aa26d0448c020c93109ac2b000203e07c4497b7e85ebe556bba6724df453dac",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 17.03886511273916,
+        "SSIM": 0.8177648186683655
+      },
+      {
+        "file": "00001.png",
+        "gt_sha256": "92b0b03c4e4ffc849cb390db7911a483d51724c612db92ab608e5be1056ed0cb",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 14.196593075686243,
+        "SSIM": 0.7971634268760681
+      },
+      {
+        "file": "00002.png",
+        "gt_sha256": "7f02fcfb3aafbb2e6e83fd4c82f45e07225641545919105e33093a01baa1259b",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 16.3288598218015,
+        "SSIM": 0.8094858527183533
+      },
+      {
+        "file": "00003.png",
+        "gt_sha256": "b420a5532f9802c12009639bc71f8ddd988d25b9ff9a0ae4bdbde1bc48cc7763",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 15.04092149699839,
+        "SSIM": 0.7978371381759644
+      },
+      {
+        "file": "00004.png",
+        "gt_sha256": "db57e65e270a9742bbdf304b8f73930824d4db28502169efcad8eef2feae5636",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 12.08272883522864,
+        "SSIM": 0.7827008962631226
+      },
+      {
+        "file": "00005.png",
+        "gt_sha256": "3b5b94338fa32a6b4b4fe0f883a9a424417b02bd8425477bdd95a4f04a697b05",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 15.47647464883047,
+        "SSIM": 0.7672998309135437
+      },
+      {
+        "file": "00006.png",
+        "gt_sha256": "727622373f7a337baa10d19868cd4487f37447589892efd7746f7e61135a6aee",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 22.858596006519075,
+        "SSIM": 0.8736502528190613
+      }
+    ]
+  },
+  "public_baselines/endo4dgx_simcol_src5000_l1/test/ours_7000/renders": {
+    "protocol": "uint8 PNG RGB /255, full image, no mask/crop, mean per-view PSNR and 3DGS 11x11 Gaussian SSIM; no LPIPS recomputation",
+    "test_set_hash": "438ee61a9d9a",
+    "n": 7,
+    "PSNR": 11.536105736556635,
+    "SSIM": 0.608531287738255,
+    "per_view": [
+      {
+        "file": "00000.png",
+        "gt_sha256": "8aa26d0448c020c93109ac2b000203e07c4497b7e85ebe556bba6724df453dac",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 11.778809710647757,
+        "SSIM": 0.5803655385971069
+      },
+      {
+        "file": "00001.png",
+        "gt_sha256": "92b0b03c4e4ffc849cb390db7911a483d51724c612db92ab608e5be1056ed0cb",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 9.645587728623756,
+        "SSIM": 0.6061469912528992
+      },
+      {
+        "file": "00002.png",
+        "gt_sha256": "7f02fcfb3aafbb2e6e83fd4c82f45e07225641545919105e33093a01baa1259b",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 13.751405779597231,
+        "SSIM": 0.6045470237731934
+      },
+      {
+        "file": "00003.png",
+        "gt_sha256": "b420a5532f9802c12009639bc71f8ddd988d25b9ff9a0ae4bdbde1bc48cc7763",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 11.021190790980116,
+        "SSIM": 0.6167472004890442
+      },
+      {
+        "file": "00004.png",
+        "gt_sha256": "db57e65e270a9742bbdf304b8f73930824d4db28502169efcad8eef2feae5636",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 11.629992612238414,
+        "SSIM": 0.6350059509277344
+      },
+      {
+        "file": "00005.png",
+        "gt_sha256": "3b5b94338fa32a6b4b4fe0f883a9a424417b02bd8425477bdd95a4f04a697b05",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 10.556801668566273,
+        "SSIM": 0.5645706653594971
+      },
+      {
+        "file": "00006.png",
+        "gt_sha256": "727622373f7a337baa10d19868cd4487f37447589892efd7746f7e61135a6aee",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 12.368951865242908,
+        "SSIM": 0.6523356437683105
+      }
+    ]
+  },
+  "public_baselines/endo4dgx_simcol_src5000_l1/test/ours_7000/render_restored": {
+    "protocol": "uint8 PNG RGB /255, full image, no mask/crop, mean per-view PSNR and 3DGS 11x11 Gaussian SSIM; no LPIPS recomputation",
+    "test_set_hash": "438ee61a9d9a",
+    "n": 7,
+    "PSNR": 15.967538516143472,
+    "SSIM": 0.8159938028880528,
+    "per_view": [
+      {
+        "file": "00000.png",
+        "gt_sha256": "8aa26d0448c020c93109ac2b000203e07c4497b7e85ebe556bba6724df453dac",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 16.08891646824714,
+        "SSIM": 0.8097255825996399
+      },
+      {
+        "file": "00001.png",
+        "gt_sha256": "92b0b03c4e4ffc849cb390db7911a483d51724c612db92ab608e5be1056ed0cb",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 14.534885786574794,
+        "SSIM": 0.8147746920585632
+      },
+      {
+        "file": "00002.png",
+        "gt_sha256": "7f02fcfb3aafbb2e6e83fd4c82f45e07225641545919105e33093a01baa1259b",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 16.406955268117915,
+        "SSIM": 0.8259868025779724
+      },
+      {
+        "file": "00003.png",
+        "gt_sha256": "b420a5532f9802c12009639bc71f8ddd988d25b9ff9a0ae4bdbde1bc48cc7763",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 14.855676247684432,
+        "SSIM": 0.8122920393943787
+      },
+      {
+        "file": "00004.png",
+        "gt_sha256": "db57e65e270a9742bbdf304b8f73930824d4db28502169efcad8eef2feae5636",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 12.449950581951292,
+        "SSIM": 0.7956154942512512
+      },
+      {
+        "file": "00005.png",
+        "gt_sha256": "3b5b94338fa32a6b4b4fe0f883a9a424417b02bd8425477bdd95a4f04a697b05",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 15.61071834094853,
+        "SSIM": 0.7702117562294006
+      },
+      {
+        "file": "00006.png",
+        "gt_sha256": "727622373f7a337baa10d19868cd4487f37447589892efd7746f7e61135a6aee",
+        "shape": [
+          475,
+          475,
+          3
+        ],
+        "PSNR": 21.825666919480206,
+        "SSIM": 0.8833502531051636
+      }
+    ]
+  }
+}

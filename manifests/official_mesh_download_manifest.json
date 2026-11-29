@@ -1,0 +1,187 @@
+{
+  "download_authorization": {
+    "granted": true,
+    "date": "2026-11-21",
+    "license": "CC BY 4.0",
+    "scope": "seven official regional mesh archives, with attribution",
+    "source": "explicit user approval reported by root; no credential or access restriction bypass"
+  },
+  "official_dataset_doi": "10.7281/T1/JC64MK",
+  "assets": [
+    {
+      "mesh_id": "c2_sigmoid",
+      "source_anatomy_id": "C3VDv2_c2",
+      "archive_filename": "c2_sigmoid_model.zip",
+      "publisher_md5": "5c5ce62c1110c7ae0a9cd535b6118b09",
+      "source_url": "https://archive.data.jhu.edu/file.xhtml?datasetVersionId=1307&fileId=14222",
+      "checksum_source_note": "official record plus current download",
+      "role": "planned_new_region",
+      "status": "archive_checksum_and_CRC_verified_geometry_pending",
+      "geometry_eligibility_verified": false,
+      "local_archive": "./workspace",
+      "bytes": 7328308,
+      "actual_md5": "5c5ce62c1110c7ae0a9cd535b6118b09",
+      "sha256": "2b2a8111898afae7ad2aa66a2bc92c803e6f799d32dd2b735aca90f17406a968",
+      "zip_crc_failure": null,
+      "publisher_checksum_verified": true,
+      "obj_members": [
+        {
+          "name": "c2_sigmoid.obj",
+          "bytes": 17925514,
+          "sha256": "cd7adb02ee7d5bc297714c470be259adea648127dbec0f052168b0b1dd6a1f39"
+        }
+      ]
+    },
+    {
+      "mesh_id": "c2_descending",
+      "source_anatomy_id": "C3VDv2_c2",
+      "archive_filename": "c2_descending_model.zip",
+      "publisher_md5": "d895911b8a3d7d4391ba1d3789a42a7a",
+      "source_url": "https://doi.org/10.7281/T1/JC64MK",
+      "checksum_source_note": "official models table UI verified by root on2026-11-21",
+      "role": "planned_new_region",
+      "status": "archive_checksum_and_CRC_verified_geometry_pending",
+      "geometry_eligibility_verified": false,
+      "local_archive": "./workspace",
+      "bytes": 18104932,
+      "actual_md5": "d895911b8a3d7d4391ba1d3789a42a7a",
+      "sha256": "d00b7e90f81fe93640587c3801325d4c792f208e51bf2a93ebde5499a4ebc3d5",
+      "zip_crc_failure": null,
+      "publisher_checksum_verified": true,
+      "obj_members": [
+        {
+          "name": "c2_descending.obj",
+          "bytes": 44749810,
+          "sha256": "3736aa6e65ca5655ff7230b5c2a69b0a192e50ebab273f8108e1f12ed8da4237"
+        }
+      ]
+    },
+    {
+      "mesh_id": "c1_descending",
+      "source_anatomy_id": "C3VDv2_c1",
+      "archive_filename": "c1_descending_model.zip",
+      "publisher_md5": "eaf7abc233ee91614f77f1c521b1af35",
+      "source_url": "https://archive.data.jhu.edu/file.xhtml?fileId=14305&version=3.0",
+      "checksum_source_note": "previously inspected official cached file record; verify current record if mismatch",
+      "role": "canonical_exclusion_reference",
+      "status": "archive_checksum_and_CRC_verified_geometry_pending",
+      "geometry_eligibility_verified": false,
+      "local_archive": "./workspace",
+      "bytes": 7354898,
+      "actual_md5": "eaf7abc233ee91614f77f1c521b1af35",
+      "sha256": "ddd7e4a395a3fc6b3bac1cfb0609a04c9e29e5e788630c0cde20e5561d30191a",
+      "zip_crc_failure": null,
+      "publisher_checksum_verified": true,
+      "obj_members": [
+        {
+          "name": "c1_descending.obj",
+          "bytes": 18802104,
+          "sha256": "aca5f586fcedb75ebb0c15a2772c910dbc47c2346b93242419080bf6348d69a9"
+        }
+      ]
+    },
+    {
+      "mesh_id": "c1_ascending",
+      "source_anatomy_id": "C3VDv2_c1",
+      "archive_filename": "c1_ascending_model.zip",
+      "publisher_md5": "c441170ac5eeeeaf5ea7b3166bf72cc4",
+      "source_url": "https://doi.org/10.7281/T1/JC64MK",
+      "checksum_source_note": "previously inspected official cached dataset record; verify current record if mismatch",
+      "role": "canonical_exclusion_reference",
+      "status": "archive_checksum_and_CRC_verified_geometry_pending",
+      "geometry_eligibility_verified": false,
+      "local_archive": "./workspace",
+      "bytes": 29355971,
+      "actual_md5": "c441170ac5eeeeaf5ea7b3166bf72cc4",
+      "sha256": "ccdd398dab39b79e201a40c55e240761046b40c75a2094b7a743e547cbef9513",
+      "zip_crc_failure": null,
+      "publisher_checksum_verified": true,
+      "obj_members": [
+        {
+          "name": "c1_ascending.obj",
+          "bytes": 75267458,
+          "sha256": "9cfcefd768414a7fd3bd3278403603046f3b06d1a84104faf5a682d11865e6c0"
+        }
+      ]
+    },
+    {
+      "mesh_id": "c1_cecum",
+      "source_anatomy_id": "C3VDv2_c1",
+      "archive_filename": "c1_cecum_model.zip",
+      "publisher_md5": "1135b4cb05d6e3f52f0df0001087cb3d",
+      "source_url": "https://doi.org/10.7281/T1/JC64MK",
+      "checksum_source_note": "previously inspected official cached dataset record; verify current record if mismatch",
+      "role": "canonical_exclusion_reference",
+      "status": "archive_checksum_and_CRC_verified_geometry_pending",
+      "geometry_eligibility_verified": false,
+      "local_archive": "./workspace",
+      "bytes": 20038080,
+      "actual_md5": "1135b4cb05d6e3f52f0df0001087cb3d",
+      "sha256": "64c4c1136e1a052cda539592bf877f1782fd4d73de83364dc5b517c1a18f7361",
+      "zip_crc_failure": null,
+      "publisher_checksum_verified": true,
+      "obj_members": [
+        {
+          "name": "c1_cecum.obj",
+          "bytes": 62695390,
+          "sha256": "834e2d5b3dc8bc0d274e2819fa7796d397a1bfaf97c2ea9444e980a7c1f3a4ab"
+        }
+      ]
+    },
+    {
+      "mesh_id": "c1_transverse1",
+      "source_anatomy_id": "C3VDv2_c1",
+      "archive_filename": "c1_transverse1_model.zip",
+      "publisher_md5": "a50debe908de6c7bb25dee2b767c062b",
+      "source_url": "https://doi.org/10.7281/T1/JC64MK",
+      "checksum_source_note": "previously inspected official cached dataset record; verify current record if mismatch",
+      "role": "canonical_exclusion_reference",
+      "status": "archive_checksum_and_CRC_verified_geometry_pending",
+      "geometry_eligibility_verified": false,
+      "local_archive": "./workspace",
+      "bytes": 11101629,
+      "actual_md5": "a50debe908de6c7bb25dee2b767c062b",
+      "sha256": "25c6aded3ca23690cc3da933e83c086e91b80dfade8214cf8c6403468810c45e",
+      "zip_crc_failure": null,
+      "publisher_checksum_verified": true,
+      "obj_members": [
+        {
+          "name": "c1_transverse1.obj",
+          "bytes": 27977801,
+          "sha256": "5816962327308ff56e5694b5184729fda4abbba4e7c3b569de7cdf691f854b82"
+        }
+      ]
+    },
+    {
+      "mesh_id": "c2_cecum",
+      "source_anatomy_id": "C3VDv2_c2",
+      "archive_filename": "c2_cecum_model.zip",
+      "publisher_md5": "1f98f87f77bfc41147d735ef415056de",
+      "source_url": "https://archive.data.jhu.edu/file.xhtml?datasetVersionId=1205&fileId=14370",
+      "checksum_source_note": "previously inspected official cached file record; verify current record if mismatch",
+      "role": "canonical_exclusion_reference",
+      "status": "archive_checksum_and_CRC_verified_geometry_pending",
+      "geometry_eligibility_verified": false,
+      "local_archive": "./workspace",
+      "bytes": 14472402,
+      "actual_md5": "1f98f87f77bfc41147d735ef415056de",
+      "sha256": "482f0b1f59ca93e02600a7222c4fa7cdb5c1a0e2be75e678e3fc21047edfe01f",
+      "zip_crc_failure": null,
+      "publisher_checksum_verified": true,
+      "obj_members": [
+        {
+          "name": "c2_cecum.obj",
+          "bytes": 48472641,
+          "sha256": "58e911710d91436d87c524af89665d4d7bd8123479558565c7d7e926532988ca"
+        }
+      ]
+    }
+  ],
+  "verified_archive_count": 7,
+  "new_region_count_planned": 2,
+  "source_colon_ids_in_planned_new_regions": [
+    "C3VDv2_c2"
+  ],
+  "warning": "Archive verification alone does not establish new-geometry eligibility, valid endoluminal placement or model accuracy. Both new regional meshes share the c2 source colon with c2_cecum.",
+  "models_evaluated": 0
+}
