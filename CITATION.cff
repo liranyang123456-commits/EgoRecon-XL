@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use EgoDeform-Sim or EgoRecon-XL in your research, please cite our paper."
+title: "How Endoscope Ego-Motion Governs Visual Tracking and Dynamic Scene Reconstruction: Foundation-Model Analysis and Decoupled Learning"
+authors:
+  - family-names: Li
+    given-names: Ranyang
+    email: lry@haut.edu.cn
+  - family-names: Yu
+    given-names: Qinghua
+  - family-names: Qiao
+    given-names: Lishan
+url: "https://github.com/liranyang123456-commits/EgoRecon-XL"
+repository-code: "https://github.com/liranyang123456-commits/EgoRecon-XL"
+license: MIT

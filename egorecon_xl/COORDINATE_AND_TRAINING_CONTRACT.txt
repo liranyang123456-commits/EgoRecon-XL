@@ -1,0 +1,121 @@
+Corrected-label EgoRecon-XL continuation, 2026-11-21
+
+Physical target
+---------------
+R_k is the orthogonal 3x3 block of C2W at the source image. The renderer's
+actual base orientation is [[0,0,1],[-1,0,0],[0,1,0]], determinant -1.
+The same reflection belongs to every camera/world mapping; forcing each R_k
+to determinant +1 would corrupt image axes. Camera x/right, y/down, z/forward
+are the coordinates already used by K and camera-z depth.
+
+The main-arm scene displacement is s_Ck = R_k^T (W_next - W_k), in mm.
+For a point X_Ck, X_Cnext = R_relative (X_Ck + s_Ck) + t_relative.
+R_relative = R_next^T R_k has determinant +1. Translation is in target-camera
+axes and millimetres. Vector conversion never adds camera translation.
+For any common orthogonal world basis change Q (including reflection),
+R'_k=Q R_k and s'_W=Q s_W produce exactly the same s_Ck. This removes the
+unobservable absolute world gauge from the desired RGB prediction target.
+
+Architecture and losses
+-----------------------
+The old graph_offsets[t+1]-graph_offsets[t] is removed. Camera-frame absolute
+offsets at different times cannot be directly subtracted. A single linear
+head instead reads concatenated node features for each source/target pair
+and directly predicts a source-camera nodal displacement. The existing
+softmax blending weights and dense residual form the per-pixel displacement.
+Graph attention/queries/norm remain feature extractors; the unused graph
+position head is removed. This is a coordinate-semantic repair and changes
+the old 3D decoder parameterization; comparisons must disclose this.
+
+Temporal smoothing compares Rpred_k d_k with d_(k+1), at constant horizon
+16/30 seconds. Rpred is detached to prevent an auxiliary deformation
+regularizer from changing camera pose. No GT rotation or absolute camera
+transform enters the model or this regularizer. For the world-frame control,
+direct world vectors are compared without camera transport.
+
+Flow losses use a shared target-visible domain; source depth is supervised
+where finite and positive even if the corresponding target is occluded.
+Every uncertainty pixel uses its own detached tissue-flow squared residual,
+not a batch-average EPE scalar. Empty valid domains yield zero, and masked
+NaN targets are sanitized before arithmetic. Flow remains native pixels;
+the pooled solver uses native-pixel grids and K, so interpolating its output
+does not multiply magnitude by eight. Relative rotation loss stays FP32.
+Actual rendered Position AOVs project to raster index+0.5 under unchanged K.
+Consequently the stride8 pooled grid is 8*j+4.0, not the historical8*j+3.5.
+No principal-point adjustment is made in the loader or evaluator. Subtracting
+0.5 from K AND using the corrected grid would double-apply the correction.
+The checkpoint contract records this raster convention (v2-raster).
+The solver receives each pair's own K instead of reusing pair zero's K.
+
+Data isolation
+--------------
+Training only accepts explicit role=training manifests, source anatomy
+C3VDv2_c1, corrected target-raster-zbuffer-horizon-v2 metadata, exact horizon
+16 and source fps30, native images320x256. It checks manifest content hash,
+every pair file hash, relative transform consistency, source/target IDs and
+timestamps, consecutive RGB/poses, and visible-label flow closure.
+It rejects held-out c2 anatomy/mesh metadata and never discovers input by
+an unreviewed directory glob. Independent material QA must bind the completed
+renderer inputs/outputs and enter the manifest before training admission.
+No test loader or automatic test-driven selection exists in the trainer.
+
+Initialization and fixed budget
+-------------------------------
+This is corrected-data retraining/continuation, not training from scratch.
+The non-3D network warmstarts the existing 100k checkpoint. Old scene residual
+and graph-weight output heads are reset; old graph nodes/offset heads are
+discarded; the new pairwise graph displacement head starts at zero. Graph
+weights use the standard fresh Conv2d initialization. Optimizer and all
+counters start afresh. The old 100k field counts microbatches, not necessarily
+100k optimizer updates, and is preserved as legacy_step_counter only.
+
+Both coordinate arms use seed20261121, identical RGB windows/order, initial
+network state, batch/accumulation, optimizer and loss weights. Defaults:
+AdamW lr1e-5 (one fifth of the old5e-5, a conservative continuation rate),
+weight decay1e-4, gradient clip1, batch2xaccumulation4 = effective8 clips,
+8 consecutive pairs/clip, no GT teacher inputs. Preserve these together in
+both arms if GPU constraints require a prospective batch adjustment.
+No rate/loss choice was selected using c2 test outcomes.
+
+Primary arm: 5000 optimizer updates, save1000 and5000. Gauge control:1000
+optimizer updates, save1000. Only primary1000 vs control1000 isolates the
+coordinate/loss-transport comparison at matched compute. Primary5000 must
+not be described as matched-budget superiority over control1000.
+Dense loss coefficients are recorded in retrain_losses.DEFAULT_WEIGHTS.
+Both supplied configs explicitly retain the previous train_repair.py protocol's
+final-pose rotation weight1.0 and seed-pose rotation0.1/translation0.05, rather
+than accidentally reverting to the old fixed/train_egorecon_xl.py weight0.1.
+This choice follows the already specified prior repair protocol; it was not
+tuned against c2. Variable16/32/64frame pose-only sampling from the prior repair
+is not used: the corrected dense run is strictly16frame. Full weights and code
+hashes are retained in each run.
+Each checkpoint includes optimizer_updates/global_microstep/samples_seen,
+data and code hashes, initialized-state hashes, coordinate contract, and
+warmstart source. Logs include a cumulative actual RGB/frame order digest;
+the first1000 updates of both arms must agree before comparing the arms.
+
+Inference and reporting
+-----------------------
+Use corrected_inference.load_corrected_checkpoint with the expected frame;
+legacy checkpoints or mismatched frame contracts fail closed. predict_rgb
+accepts RGB/K only. Even direct model.eval() rejects GT flow/depth arguments.
+Model outputs scene_flow plus explicit scene_flow_source_camera (main arm)
+or scene_flow_world (control). Evaluate against the matching transformed
+target AFTER inference, with the same manifest windows and visibility mask.
+Do not pass T_k as a model input. If world-coordinate visualizations are
+needed, using GT R_k to transform predictions is an evaluation-only rendering
+operation and must never be described as an inference capability.
+
+A shorter N-pair clip requires N+1 RGB frames and N intrinsics matrices.
+The training loader supplies source images plus image_next; the model appends
+only the final target frame after validating consecutive pairs in the loader.
+
+Tests
+-----
+python -m unittest discover -s CODE_DIRECTORY -p "test_*.py" -v
+NumPy tests cover actual reflected axes, proper/improper gauge invariance,
+independent world-point projection closure, improper relative rotations,
+scale rejection, horizon16/timestamp rejection, zero controls and c2 leakage.
+Torch CPU tests cover uncertainty gradients, source-depth occlusion domain,
+NaN masking, batch mask semantics, predicted-R transport, one-pair graph,
+native-pixel solver scale, rotation loss gradients and inference GT rejection.

@@ -1,0 +1,30 @@
+{
+  "model": {
+    "pretrained": false,
+    "dimension": 768,
+    "spatial_layers": 4,
+    "temporal_layers": 8,
+    "pose_layers": 4,
+    "graph_nodes": 32,
+    "correlation_radius": 4,
+    "solver_steps": 2,
+    "gradient_checkpoint": true,
+    "scene_frame": "world"
+  },
+  "training": {
+    "seed": 20261121,
+    "optimizer_updates": 1000,
+    "batch_size": 2,
+    "accumulation": 4,
+    "learning_rate": 0.00001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "workers": 4,
+    "gt_flow_optimizer_updates": 0,
+    "gt_depth_optimizer_updates": 0,
+    "log_every_updates": 10,
+    "save_updates": [1000],
+    "loss_weights": {"rotation": 1.0, "seed_rotation": 0.1, "seed_translation": 0.05}
+  },
+  "data": {"clip_length": 8, "window_stride": 1}
+}
