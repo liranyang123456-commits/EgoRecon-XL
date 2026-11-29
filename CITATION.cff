@@ -5,10 +5,16 @@ authors:
   - family-names: Li
     given-names: Ranyang
     email: lry@haut.edu.cn
-  - family-names: Yu
-    given-names: Qinghua
-  - family-names: Qiao
-    given-names: Lishan
+  - family-names: Wei
+    given-names: Nan
+  - family-names: Lin
+    given-names: Zhipeng
+  - family-names: Guo
+    given-names: Xiaodong
+  - family-names: Liu
+    given-names: Wufeng
+  - family-names: Fan
+    given-names: Chao
 url: "https://github.com/liranyang123456-commits/EgoRecon-XL"
 repository-code: "https://github.com/liranyang123456-commits/EgoRecon-XL"
 license: MIT
