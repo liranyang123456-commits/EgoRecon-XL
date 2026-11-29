@@ -1,0 +1,62 @@
+{
+  "results": {
+    "no_tissue105k_matched9": {
+      "all": 0.17657194602140347,
+      "moving": 0.25868453141961645,
+      "fixed": 0.017176927307225347,
+      "ratio_pct": 6.228131661076806,
+      "pred_rot": 0.01371493107250418,
+      "gt_rot": 0.2586606207376932
+    },
+    "solver1_105k_matched9": {
+      "all": 0.16495305079450595,
+      "moving": 0.24391919901466125,
+      "fixed": 0.01166582189655745,
+      "ratio_pct": 8.061116216026381,
+      "pred_rot": 0.017564589702933547,
+      "gt_rot": 0.2586606207376932
+    },
+    "clip2_105k_matched9": {
+      "all": 0.17917619409625288,
+      "moving": 0.26304159953793166,
+      "fixed": 0.016378642356523466,
+      "ratio_pct": 4.760164991521642,
+      "pred_rot": 0.01039949440596097,
+      "gt_rot": 0.2586606207376932
+    },
+    "short_teacher15k_matched9": {
+      "all": 0.16572124729084897,
+      "moving": 0.24144282270886577,
+      "fixed": 0.018732306773522285,
+      "ratio_pct": 9.187424112770795,
+      "pred_rot": 0.020251136482001202,
+      "gt_rot": 0.2586606207376932
+    }
+  },
+  "provenance": {
+    "no_tissue105k_matched9": {
+      "checkpoint": "/data/egorecon/runs/ablation_no_tissue/checkpoint_step0105000.pt",
+      "checkpoint_sha256": "9a8e58ee1c9d7c0bd5113db6bea6e6bee0198222d665373b1cb73b27aead3f34",
+      "seconds": 65.4736545085907,
+      "sequences": 100
+    },
+    "solver1_105k_matched9": {
+      "checkpoint": "/data/egorecon/runs/ablation_solver1/checkpoint_step0105000.pt",
+      "checkpoint_sha256": "ed653370122cf9e7a34bda9941890ce160c82676e5201eb59aa5af495aa68222",
+      "seconds": 63.961413860321045,
+      "sequences": 100
+    },
+    "clip2_105k_matched9": {
+      "checkpoint": "/data/egorecon/runs/ablation_clip2/checkpoint_step0105000.pt",
+      "checkpoint_sha256": "e3a3e658c71943768d944f2b0ac92cf593e087612e49a438bd4db4704607bfd5",
+      "seconds": 64.00650095939636,
+      "sequences": 100
+    },
+    "short_teacher15k_matched9": {
+      "checkpoint": "/data/egorecon/runs/ablation_short_teacher/checkpoint_step0015000.pt",
+      "checkpoint_sha256": "b1fd3524795c94f1a24fb66ae47431bd1a457ce44c907e817ddca6493e99a9bf",
+      "seconds": 62.74320387840271,
+      "sequences": 100
+    }
+  }
+}

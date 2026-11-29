@@ -1,0 +1,17 @@
+{
+  "method": "dvgt1",
+  "checkpoint": "/data/egorecon/sota/dvgt/ckpt/dvgt1.pt",
+  "checkpoint_sha256": "8e1ab60f901cffc3316fa0a09f24ddcf6b90d0221cf7bfea64664c6f83cc1e22",
+  "precision": "bf16_forward_fp32_pose_decode",
+  "seed": 20261122,
+  "preprocessing": "official load_fn crop mode, width 512, height rounded to 16 (416 for 320x256), PIL BICUBIC, [0,1]",
+  "camera_convention": "official OpenCV RDF C2W (ego_n_to_ego_0 from decode_pose absT_quaR); W2C = inv(C2W); relative = W2C_next @ inv(W2C_curr)",
+  "runner_sha256": "1c30f36bd12da0f4415372137481e6b4be3c44bcccc11e8156dccf461a6aff95",
+  "torch_version": "2.5.0+cu124",
+  "benchmark": "native100",
+  "manifest": "/data/egorecon/workspace/experiments/independent_validation_20261121/full_native_external_manifest.json",
+  "manifest_sha256": "a574695d9964a83093e540f466447f75f23f974a480aa2dd8c444630f19d3dfa",
+  "context_frames": 9,
+  "window_policy": "all_nonoverlap8_plus_tail",
+  "translation_policy": "withheld: uncalibrated scale and independent nine-frame window gauges"
+}

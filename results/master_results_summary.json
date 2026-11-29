@@ -1,0 +1,670 @@
+{
+  "families": {
+    "A_XL_pose": {
+      "existing100_native": {
+        "identity": 0.06658054506055523,
+        "original": 0.06618744926411523,
+        "control": 0.08733896940917515,
+        "repaired": 0.10042462913905412,
+        "vggt1b": 0.9243235124219515,
+        "streamvggt": 1.0503236825537097,
+        "reloc3r512": 0.7620908400901699,
+        "endo3r": 6.6475704924403605,
+        "moving": {
+          "identity": 0.10087961372811398,
+          "original": 0.09602092717067835,
+          "control": 0.07060606160952244,
+          "repaired": 0.0857554555822255,
+          "endo3r": 7.139194811953773
+        },
+        "in_paper": "tab:nativefull (eight methods) + Endo3R paragraph"
+      },
+      "existing100_sparse": {
+        "original": 0.171,
+        "control": 0.145,
+        "repaired": 0.14,
+        "identity": 0.171,
+        "moving": {
+          "original": 0.255,
+          "control": null,
+          "repaired": null
+        },
+        "in_paper": "tab:rotation family (holdout_rows.tex)"
+      },
+      "matched13": {
+        "coupled": {
+          "vggt": 1.4249405970477296,
+          "omega": 0.43186371993176015,
+          "monst3r": 0.47812876300987334,
+          "reloc3r": 1.118621045951758,
+          "xl": 0.2086710050306726,
+          "identity": 0.21501945757997487
+        },
+        "controls": {
+          "vggt": 0.34575045404062743,
+          "omega": 0.09035064135143665,
+          "monst3r": 0.12325903420233658,
+          "reloc3r": 0.26909124273783824,
+          "xl": 0.13941711643653232,
+          "identity": 0.14071138613412404
+        },
+        "all": {
+          "vggt": 1.0928820915070827,
+          "omega": 0.3267827726762759,
+          "monst3r": 0.36893807722293903,
+          "reloc3r": 0.857227260347475,
+          "xl": 0.1873621162324756,
+          "identity": 0.19215543559663614
+        },
+        "heldout": {
+          "vggt": 1.9577244428932377,
+          "omega": 0.674503043429869,
+          "monst3r": 0.41785249884070047,
+          "reloc3r": 2.0606827201302003,
+          "xl": 0.2092676141110323,
+          "identity": 0.21501945757997487
+        }
+      },
+      "corrected_retraining": {
+        "pose": {
+          "source1000_new40": {
+            "all": 0.8908343986211437,
+            "moving": 0.9755701655914356,
+            "coupled": 0.9798530690785242,
+            "camera_only": 0.9670043586172583,
+            "tissue_only_false_rotation": 0.12821249588851677,
+            "rotation_ratio": 0.17045754424528228,
+            "identity_all": 0.8591695410300375,
+            "n": [
+              40
+            ]
+          },
+          "source1000_existing100": {
+            "all": 0.058241458576542324,
+            "moving": 0.0800728839547365,
+            "coupled": 0.0667707975126804,
+            "camera_only": 0.09259249472373046,
+            "tissue_only_false_rotation": 0.015862809312988953,
+            "rotation_ratio": 0.5588931106949904,
+            "identity_all": 0.06658054506055523,
+            "n": [
+              100
+            ]
+          },
+          "source5000_new40": {
+            "all": 0.9184161242350122,
+            "moving": 0.9930548317625801,
+            "coupled": 0.998769811999804,
+            "camera_only": 0.9816248712881325,
+            "tissue_only_false_rotation": 0.2466677564869016,
+            "rotation_ratio": 0.3352374158725152,
+            "identity_all": 0.8591695410300375,
+            "n": [
+              40
+            ]
+          },
+          "source5000_existing100": {
+            "all": 0.06719665981626076,
+            "moving": 0.08730520595413302,
+            "coupled": 0.07147645636173207,
+            "camera_only": 0.10220285262933392,
+            "tissue_only_false_rotation": 0.028162423195685193,
+            "rotation_ratio": 0.40459678877448063,
+            "identity_all": 0.06658054506055523,
+            "n": [
+              100
+            ]
+          },
+          "world1000_new40": {
+            "all": 0.8899234893492649,
+            "moving": 0.9747374957628997,
+            "coupled": 0.9787417661556373,
+            "camera_only": 0.9667289549774244,
+            "tissue_only_false_rotation": 0.1265974316265519,
+            "rotation_ratio": 0.1639871384542232,
+            "identity_all": 0.8591695410300375,
+            "n": [
+              40
+            ]
+          },
+          "world1000_existing100": {
+            "all": 0.05786321094074616,
+            "moving": 0.07968907483689727,
+            "coupled": 0.06514408712470676,
+            "camera_only": 0.09337847503660598,
+            "tissue_only_false_rotation": 0.01549535749527631,
+            "rotation_ratio": 0.5148210895952162,
+            "identity_all": 0.06658054506055523,
+            "n": [
+              100
+            ]
+          }
+        },
+        "dense": {
+          "new40": {
+            "source1000": {
+              "model": [
+                9.919540163932192,
+                4.71512622841546,
+                7.555913496204317,
+                1.2625132874680571,
+                0.10379406612855664,
+                88.39010125698947,
+                13.028670888993924
+              ],
+              "zero": [
+                9.95803443830343,
+                4.661392368243926,
+                7.409420357944478,
+                1.3268486281936078,
+                null,
+                null,
+                45.76435060900369
+              ]
+            },
+            "source5000": {
+              "model": [
+                10.349215667110162,
+                4.724517713945839,
+                8.428837387271695,
+                1.078994982162279,
+                0.5165559762500394,
+                86.81653942416467,
+                13.138170783199758
+              ],
+              "zero": [
+                9.95803443830343,
+                4.661392368243926,
+                7.409420357944478,
+                1.3268486281936078,
+                null,
+                null,
+                45.76435060900369
+              ]
+            },
+            "world1000": {
+              "model": [
+                9.916759355832175,
+                4.716161299464981,
+                7.544721643918299,
+                1.2638610722037882,
+                0.0999454374834334,
+                88.08825178789036,
+                13.21230762992072
+              ],
+              "zero": [
+                9.95803443830343,
+                4.661392368243926,
+                7.409420357944478,
+                1.3268486281936078,
+                null,
+                null,
+                45.76435060900369
+              ]
+            }
+          }
+        },
+        "endo3r_existing100": {
+          "all": 6.6475704924403605,
+          "moving": 7.139194811953773,
+          "fixed": 5.693240931031972,
+          "ratio_pct": 88.1547605180147,
+          "coupled": 7.2975787432395425,
+          "camera_only": 6.990127582508343,
+          "n": 100
+        }
+      }
+    },
+    "B_new40_pose": {
+      "identity": {
+        "all": 0.8591695410300378,
+        "coupled": 0.954632823366708,
+        "camera_only": 0.954632823366708,
+        "tissue_only": 7.130810219724697e-15
+      },
+      "original": {
+        "all": 0.8706693090886981,
+        "coupled": 0.9601594213998831,
+        "camera_only": 0.9601767833072029,
+        "tissue_only": 0.06520621256607302
+      },
+      "control": {
+        "all": 0.9262845460265965,
+        "coupled": 1.0040538449906053,
+        "camera_only": 0.987313799693248,
+        "tissue_only": 0.2765809912425894
+      },
+      "repaired": {
+        "all": 0.9326323525160676,
+        "coupled": 1.010280423515301,
+        "camera_only": 0.9976642419975211,
+        "tissue_only": 0.27164825807630744
+      },
+      "vggt": {
+        "all": 1.6533300706342797,
+        "coupled": 2.0241334249010468,
+        "camera_only": 0.9459982405056854,
+        "tissue_only": 1.5505054354194616
+      },
+      "streamvggt": {
+        "all": 1.2973990170742122,
+        "coupled": 1.5621635844204167,
+        "camera_only": 0.7857200826897368,
+        "tissue_only": 1.2438484161504135
+      },
+      "reloc3r512": {
+        "all": 1.585190675908331,
+        "coupled": 1.9386232883916235,
+        "camera_only": 0.8757259535522076,
+        "tissue_only": 1.592989168076946
+      },
+      "endo3r": {
+        "all": 1.8254,
+        "coupled": 2.1004,
+        "camera_only": 1.475,
+        "tissue_only": 1.2265
+      },
+      "in_paper": "tab:newregionpose + Endo3R paragraph"
+    },
+    "C_dense": {
+      "new40_retained": {
+        "tissue_flow_epe_px": {
+          "original": 7.523,
+          "control": 7.611,
+          "repaired": 7.538,
+          "zero": 7.409
+        },
+        "observed_flow_epe_px": {
+          "original": 9.967,
+          "control": 10.11,
+          "repaired": 10.036,
+          "zero": 9.958
+        },
+        "displacement_magnitude_ratio_pct": {
+          "original": 0.422,
+          "control": 0.131,
+          "repaired": 0.312
+        },
+        "depth_rmse_mm": {
+          "original": 14.284,
+          "control": 16.469,
+          "repaired": 15.975
+        },
+        "in_paper": "tab:newregiondense + cycles figure"
+      },
+      "new40_corrected": {
+        "source1000": {
+          "model": [
+            9.919540163932192,
+            4.71512622841546,
+            7.555913496204317,
+            1.2625132874680571,
+            0.10379406612855664,
+            88.39010125698947,
+            13.028670888993924
+          ],
+          "zero": [
+            9.95803443830343,
+            4.661392368243926,
+            7.409420357944478,
+            1.3268486281936078,
+            null,
+            null,
+            45.76435060900369
+          ]
+        },
+        "source5000": {
+          "model": [
+            10.349215667110162,
+            4.724517713945839,
+            8.428837387271695,
+            1.078994982162279,
+            0.5165559762500394,
+            86.81653942416467,
+            13.138170783199758
+          ],
+          "zero": [
+            9.95803443830343,
+            4.661392368243926,
+            7.409420357944478,
+            1.3268486281936078,
+            null,
+            null,
+            45.76435060900369
+          ]
+        },
+        "world1000": {
+          "model": [
+            9.916759355832175,
+            4.716161299464981,
+            7.544721643918299,
+            1.2638610722037882,
+            0.0999454374834334,
+            88.08825178789036,
+            13.21230762992072
+          ],
+          "zero": [
+            9.95803443830343,
+            4.661392368243926,
+            7.409420357944478,
+            1.3268486281936078,
+            null,
+            null,
+            45.76435060900369
+          ]
+        }
+      },
+      "native800_retained": {
+        "status": "archived dense scores invalidated by reference audit (1-frame material horizon, visibility)",
+        "in_paper": "described as excluded in native-reference-validity section"
+      }
+    },
+    "D_reconstruction": {
+      "gaussian_render_groups": {
+        "count": 43,
+        "in_paper": "tab:renderprimary + tab:renderextra"
+      },
+      "endonerf_groups": {
+        "count": 13,
+        "in_paper": "tab:nerfnative + tab:nerfhistory"
+      },
+      "simcol3d_transfer": {
+        "headline": "L2 vs L1: +0.35 dB raw rendering PSNR, -0.11 dB after illumination recovery",
+        "in_paper": "transfer section"
+      },
+      "baseline_failures": {
+        "endogs": "NaN losses at 60k steps",
+        "endo4dgs": "run interrupted",
+        "in_paper": "comparability section"
+      }
+    },
+    "E_ablations": {
+      "ablation_no_scene": {
+        "final_training_metrics": {
+          "total": 30.06028132500393,
+          "observed": 1.0579351945401037,
+          "camera": 1.083789135576891,
+          "tissue": 0.8955692721211485,
+          "scene": 0.06403306163830816,
+          "depth": 0.03368186919417764,
+          "layers": 26.41988508266979,
+          "rotation": 0.0757767594752035,
+          "translation": 0.1412059874452825,
+          "visibility": 0.34519795587818536,
+          "anchor": 1.3594001371519906,
+          "graph_smooth": 3.141772486707003e-05,
+          "observed_epe": 1.0576601795586091,
+          "camera_epe": 1.0836718756505954,
+          "tissue_epe": 0.8954293245582708,
+          "scene_epe": 0.05880626548679305,
+          "depth_rmse": 8.455917458321368
+        }
+      },
+      "ablation_no_scene_v2": {
+        "final_training_metrics": {
+          "total": 22.658793716132642,
+          "observed": 1.1329744939798756,
+          "camera": 0.9981298558207761,
+          "tissue": 0.8527875597282712,
+          "scene": 0.0846389486930067,
+          "depth": 0.05151866742447185,
+          "layers": 19.161905606429208,
+          "rotation": 0.07114568490738747,
+          "translation": 0.1367578620688125,
+          "visibility": 0.507970270620925,
+          "anchor": 1.0699741407803127,
+          "graph_smooth": 6.661865300874791e-06,
+          "observed_epe": 1.1328382982579726,
+          "camera_epe": 0.9979840977443382,
+          "tissue_epe": 0.8526164240230407,
+          "scene_epe": 0.08259292752078701,
+          "depth_rmse": 10.276815626067775
+        }
+      },
+      "ablation_no_tissue": {
+        "final_training_metrics": {
+          "total": 16.58030599855951,
+          "observed": 1.1577523274905979,
+          "camera": 1.0140124567677933,
+          "tissue": 1.0934344455653002,
+          "scene": 0.06480664112655046,
+          "depth": 0.041485442741541194,
+          "layers": 13.953052459410891,
+          "rotation": 0.07573179340039912,
+          "translation": 0.1354482193694483,
+          "visibility": 0.4804699145204255,
+          "anchor": 0.5604933918626713,
+          "graph_smooth": 7.37400903689367e-05,
+          "observed_epe": 1.15763505136062,
+          "camera_epe": 1.0138850853964687,
+          "tissue_epe": 1.093319318331778,
+          "scene_epe": 0.05982281571287915,
+          "depth_rmse": 9.836340540562357
+        }
+      },
+      "ablation_clip2": {
+        "final_training_metrics": {
+          "total": 10.77185771290333,
+          "observed": 1.1531789778437345,
+          "camera": 1.0899264561997786,
+          "tissue": 0.8281705631532016,
+          "scene": 0.06568031557159679,
+          "depth": 0.05752467387513588,
+          "layers": 6.931562661800818,
+          "rotation": 0.07441102173053585,
+          "translation": 0.1353620008636837,
+          "visibility": 0.2691742755256353,
+          "anchor": 2.1918481771864236,
+          "graph_smooth": 1.5311706726162614e-05,
+          "observed_epe": 1.1529913931520235,
+          "camera_epe": 1.0897940769611347,
+          "tissue_epe": 0.8279775168806796,
+          "scene_epe": 0.06198399276435075,
+          "depth_rmse": 11.794673875454933
+        }
+      },
+      "ablation_solver1": {
+        "final_training_metrics": {
+          "total": 21.340126684989247,
+          "observed": 1.1070969249414546,
+          "camera": 0.760130933678842,
+          "tissue": 0.651381399191783,
+          "scene": 0.06392044529185763,
+          "depth": 0.03184198877582925,
+          "layers": 18.248177842685337,
+          "rotation": 0.06595138887434067,
+          "translation": 0.12373112447167971,
+          "visibility": 0.4465365270525217,
+          "anchor": 0.8561194453069142,
+          "graph_smooth": 4.326007882140865e-05,
+          "observed_epe": 1.1069434199229415,
+          "camera_epe": 0.7599356724734285,
+          "tissue_epe": 0.6511234044742638,
+          "scene_epe": 0.05878397794090103,
+          "depth_rmse": 8.487009577027388
+        }
+      },
+      "ablation_short_teacher": {
+        "final_training_metrics": {
+          "total": 25.196897764993565,
+          "observed": 1.17329699529601,
+          "camera": 0.8758038981524962,
+          "tissue": 0.7312885867218886,
+          "scene": 0.06436721962959771,
+          "depth": 0.15653126480989157,
+          "layers": 21.566877908229028,
+          "rotation": 0.06474005556848299,
+          "translation": 0.12570120495885412,
+          "visibility": 0.4536081427575222,
+          "anchor": 1.507288301211915,
+          "graph_smooth": 7.119000718013302e-06,
+          "observed_epe": 1.173178060429969,
+          "camera_epe": 0.8756807887447732,
+          "tissue_epe": 0.7311214331231479,
+          "scene_epe": 0.059716159783856713,
+          "depth_rmse": 19.324012142079216
+        }
+      },
+      "probes": {
+        "abl_probe_no_tissue": {
+          "sequences": 13,
+          "pairs_each": 55,
+          "checkpoint_step": 105000,
+          "scored": false
+        },
+        "abl_probe_clip2": {
+          "sequences": 13,
+          "pairs_each": 55,
+          "checkpoint_step": 105000,
+          "scored": false
+        },
+        "abl_probe_solver1": {
+          "sequences": 13,
+          "pairs_each": 55,
+          "checkpoint_step": 105000,
+          "scored": false
+        },
+        "abl_probe_teacher15k": {
+          "sequences": 13,
+          "pairs_each": 55,
+          "checkpoint_step": 15000,
+          "scored": false
+        }
+      },
+      "b32_legacy_label_run": {
+        "status": "still training (legacy dense cache); excluded from frozen comparison",
+        "in_paper": "no (by design)"
+      },
+      "scored_20261122": {
+        "protocol": "identical to no_scene: 100 sequences, 2300 pairs, nine-frame windows, seed 0, BF16 inference + FP32 solver",
+        "no_tissue105k": {
+          "all": 0.1766,
+          "moving": 0.2587,
+          "fixed": 0.0172,
+          "ratio_pct": 6.2
+        },
+        "solver1_105k": {
+          "all": 0.165,
+          "moving": 0.2439,
+          "fixed": 0.0117,
+          "ratio_pct": 8.1
+        },
+        "clip2_105k": {
+          "all": 0.1792,
+          "moving": 0.263,
+          "fixed": 0.0164,
+          "ratio_pct": 4.8
+        },
+        "short_teacher15k": {
+          "all": 0.1657,
+          "moving": 0.2414,
+          "fixed": 0.0187,
+          "ratio_pct": 9.2
+        }
+      }
+    },
+    "F_auxiliary": {
+      "endo3r_legacy13_24frame": {
+        "per_sequence_rpe_r": {
+          "camera_05_rcm_stop_and_go__camera_only": 8.315861619407256,
+          "core_bending_lateral_0.5mm__tissue_only": 8.603295113784077,
+          "core_centerline_shift_lateral_4.0mm__both": 4.616928779605759,
+          "core_inflation_mixed_2.0mm__both": 6.917299916786889,
+          "core_local_push_lateral_4.0mm__both": 3.825060778707619,
+          "core_local_push_mixed_0.5mm__both": 7.068068995079996,
+          "core_local_push_mixed_8.0mm__both": 3.3769155718660504,
+          "core_peristalsis_lateral_2.0mm__both": 3.9831230455810887,
+          "core_peristalsis_lateral_2.0mm__camera_only": 5.459829178415444,
+          "core_peristalsis_lateral_8.0mm__both": 5.308087056700599,
+          "core_respiration_optical_4.0mm__both": 7.973758811426389,
+          "core_torsion_optical_1.0mm__both": 3.723594481870049,
+          "static_relative__static_static": 0.6384054334218163
+        },
+        "mean": 5.370017598665618,
+        "in_paper": "no - protocol mismatch (24-frame sampling); documented in archive README"
+      },
+      "clinical_figure_pair": {
+        "content": "export log + fields.npz (figure asset)",
+        "in_paper": "no result claim"
+      },
+      "dpvo_audit": {
+        "initialized": "4/13 sequences",
+        "mean_on_success": 0.841,
+        "in_paper": "yes, archive tables"
+      },
+      "fast3r_audit": {
+        "mean_13seq_fixed_seed": 6.32,
+        "three_config": 24.796,
+        "in_paper": "yes"
+      },
+      "endo_fast3r_audit": {
+        "mean_13seq_SO3": 0.274,
+        "three_config_projected": 0.318,
+        "in_paper": "yes"
+      },
+      "colmap": {
+        "registered": "0/13",
+        "in_paper": "yes (excluded from means)"
+      }
+    }
+  },
+  "coverage": [
+    {
+      "item": "existing100 native (8 methods incl Endo3R)",
+      "in_paper": "tab:nativefull"
+    },
+    {
+      "item": "existing100 sparse Original/Control/Repaired/Identity",
+      "in_paper": "tab:rotation"
+    },
+    {
+      "item": "matched13 archive (XL/Omega/MonST3R/Reloc3r/VGGT/StreamVGGT/EndoFASt3r/DPVO/Fast3R/COLMAP)",
+      "in_paper": "tab:archive, tab:archivecontrols"
+    },
+    {
+      "item": "new40 pose (7 methods + Endo3R)",
+      "in_paper": "tab:newregionpose"
+    },
+    {
+      "item": "corrected retraining pose (3 checkpoints x 2 benchmarks)",
+      "in_paper": "tab:correctedpose"
+    },
+    {
+      "item": "new40 dense retained + corrected",
+      "in_paper": "tab:newregiondense, tab:correcteddense"
+    },
+    {
+      "item": "rendering 43 groups + EndoNeRF 13 groups + SimCol3D transfer",
+      "in_paper": "tab:renderprimary/renderextra/nerfnative/nerfhistory + transfer section"
+    },
+    {
+      "item": "no_scene v1/v2 ablations",
+      "in_paper": "tab:noscene"
+    },
+    {
+      "item": "checkpoint duration 5k vs 100k",
+      "in_paper": "tab:checkpointduration"
+    },
+    {
+      "item": "Endo3R legacy13 (24-frame protocol, mean 5.37 deg)",
+      "in_paper": "NO - protocol mismatch, README only",
+      "action": "optional footnote"
+    },
+    {
+      "item": "no_tissue/clip2/solver1/short_teacher ablations",
+      "in_paper": "YES - tab:ablvariants (scored 2026-11-22 with gated GPU queue)"
+    },
+    {
+      "item": "b32 legacy-label continuation (running)",
+      "in_paper": "NO - by design"
+    },
+    {
+      "item": "native800 dense archived scores",
+      "in_paper": "excluded with stated reason (reference defects)"
+    },
+    {
+      "item": "historical prediction exports (xl_clean_7k/32k/60k, xl_probe_*, overfit, abl_probe_baseline/end/best/no_scene)",
+      "in_paper": "indexed as archive, not scored evidence"
+    }
+  ]
+}
